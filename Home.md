@@ -1,1 +1,3 @@
-Welcome to the monitor-core wiki!
+Ganglia Project Wiki
+
+[Release Notes](Release Notes)
