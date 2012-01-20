@@ -1,3 +1,3 @@
 Ganglia Project Wiki
 
-[Release Notes](Release-Notes)
+[Release Notes](wiki/Release-Notes)
