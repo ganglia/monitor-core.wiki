@@ -1,4 +1,4 @@
-# Version 4.0.0 (Release date 2012-01-20)
+# Version 3.3.0 (Release date 2012-02-01)
 
 * Web UI shipped with Ganglia has been upgraded to the Ganglia Web 2.0 interface.
 * metric names are sanitized to avoid breaking gmetad/UI when characters such as <, > are supplied. Those are now replaced with underscores
