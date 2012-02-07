@@ -5,6 +5,7 @@
 
  * Gmetad
    * You can now disable RRD writing. [https://github.com/ganglia/monitor-core/pull/13]
+   * Export to graphite now handles spaces in metrics, groups
 
 
 # Version 3.3.0 (Release date 2012-02-01)
