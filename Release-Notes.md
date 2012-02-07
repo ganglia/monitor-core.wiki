@@ -5,7 +5,7 @@
    * Metrics chooser in cluster view now provides metric drop down in addition to autocomplete [https://github.com/ganglia/ganglia-web/pull/36]
    * Ability to specify default size for graphs in Views [https://github.com/ganglia/ganglia-web/pull/33]
  * Gmetad
-   * You can now disable RRD writing. [https://github.com/ganglia/monitor-core/pull/13]
+   * You can now disable RRD writing - useful if you are using Ganglia only to feed Graphite [https://github.com/ganglia/monitor-core/pull/13]
    * Export to graphite now handles spaces in metrics, groups [https://github.com/ganglia/monitor-core/pull/12]
    * Minor code clean up and fixes
 
