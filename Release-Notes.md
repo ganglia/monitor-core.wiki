@@ -1,11 +1,13 @@
-# Version 3.3.1 (Release date approx)
+# Version 3.3.1 (Release date 2012-02-07)
 
  * Web
-   * Graph Zooming https://github.com/ganglia/ganglia-web/pull/39
-
+   * Graph Zooming off when Ganglia Web server and web browser in different time zones https://github.com/ganglia/ganglia-web/pull/39
+   * Metrics chooser in cluster view now provides metric drop down in addition to autocomplete [https://github.com/ganglia/ganglia-web/pull/36]
+   * Ability to specify default size for graphs in Views [https://github.com/ganglia/ganglia-web/pull/33]
  * Gmetad
-   * You can now disable RRD writing. https://github.com/ganglia/monitor-core/pull/13
-   * Export to graphite now handles spaces in metrics, groups
+   * You can now disable RRD writing. [https://github.com/ganglia/monitor-core/pull/13]
+   * Export to graphite now handles spaces in metrics, groups [https://github.com/ganglia/monitor-core/pull/12]
+   * Minor code clean up and fixes
 
 
 # Version 3.3.0 (Release date 2012-02-01)
