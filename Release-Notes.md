@@ -1,3 +1,12 @@
+# Version 3.3.1 (Release date approx)
+
+ * Web
+   * Graph Zooming [https://github.com/ganglia/ganglia-web/pull/39]]
+
+ * Gmetad
+   * You can now disable RRD writing. [https://github.com/ganglia/monitor-core/pull/13]
+
+
 # Version 3.3.0 (Release date 2012-02-01)
 
 * Web UI shipped with Ganglia has been upgraded to the Ganglia Web 2.0 interface. Changes to web UI from Gweb 2.2.0 are as follows
