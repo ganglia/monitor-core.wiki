@@ -1,10 +1,10 @@
 # Version 3.3.1 (Release date approx)
 
  * Web
-   * Graph Zooming [https://github.com/ganglia/ganglia-web/pull/39]]
+   * Graph Zooming https://github.com/ganglia/ganglia-web/pull/39
 
  * Gmetad
-   * You can now disable RRD writing. [https://github.com/ganglia/monitor-core/pull/13]
+   * You can now disable RRD writing. https://github.com/ganglia/monitor-core/pull/13
    * Export to graphite now handles spaces in metrics, groups
 
 
