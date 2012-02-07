@@ -9,7 +9,7 @@
    * Export to graphite now handles spaces in metrics, groups [https://github.com/ganglia/monitor-core/pull/12]
    * Minor code clean up and fixes
 
-  * Gmond
+ * Gmond
     * Diskstat python module incorrect IO time reporting has been fixed. [https://github.com/ganglia/gmond_python_modules/commit/3dfa5539dce7dc8890bf94dbe7ad39b313b08b75] 
 
 # Version 3.3.0 (Release date 2012-02-01)
