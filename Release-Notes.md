@@ -1,3 +1,11 @@
+# Version 3.3.2 (Release date planned 2012-03-01)
+
+ * Gmetad
+   * Fix for gmetad buffer overflow with metric value of DOUBLE_MAX [https://github.com/ganglia/monitor-core/pull/15]
+ * Gmond python modules
+   * multi traffic module has been replaced with multi interface which correctly reports all interfaces
+
+
 # Version 3.3.1 (Release date 2012-02-07)
 
  * Web
