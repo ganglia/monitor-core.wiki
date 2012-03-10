@@ -50,6 +50,7 @@ cd ganglia-dist && ./bootstrap && ./configure && make dist
  * run rpmbuild on the tarball
  * test on OpenCSW somehow?
  * run dpkg-buildpackage
+
 6. if the tarball is good, tag the clone
 ```
 git tag -s -m 'Tag v3.3.2' 3.3.2
