@@ -36,7 +36,6 @@ git add configure.in Changelog
 git commit -m 'Prepare v3.3.2 release'
 git push
 ```
-
 4. build a tarball:
  * clone the repo into a fresh directory (necessary to prove that there are no untracked files, uncommitted changes or local hacks to the autotools generated files in the tree)
  * bootstrap
@@ -46,7 +45,6 @@ git push
 git clone git://github/ganglia ganglia-dist
 cd ganglia-dist && ./bootstrap && ./configure && make dist
 ```
-
 5. test the tarball
  * extract to /tmp, run configure, make DESTDIR=/tmp/ganglia-test, ldd /tmp/ganglia-test/.../gmond, ...
  * run rpmbuild on the tarball
@@ -63,10 +61,8 @@ sha256sum ganglia-3.3.2.tar.gz
 ```
 8. upload the tarball to sourceforge or github download page?
 9. announce it on the mailing list, publish
-
-    * the checksum,
-    * the commit number of the tag,
-    * sign the email with the same PGP key used to tag
-
+ * the checksum,
+ * the commit number of the tag,
+ * sign the email with the same PGP key used to tag
 10. update other web sites (e.g. ganglia.info)
 
