@@ -2,12 +2,12 @@
 
 Please be aware that these things may change in future releases:
 
- * libmetrics/configure.in is to be merged into the main configure.in (on dpocock branch)
- * tighten the integration between the new Ganglia web code and the monitor-core repo
-  * currently in different repos
- * script to automate the process of making a release (automate the steps in this doc)
-  * maybe start with a script to automate testing the tarball?
- * automatically derive config.in values from tag (or do the opposite)
+* libmetrics/configure.in is to be merged into the main configure.in (on dpocock branch)
+* tighten the integration between the new Ganglia web code and the monitor-core repo
+ * currently in different repos
+* script to automate the process of making a release (automate the steps in this doc)
+ * maybe start with a script to automate testing the tarball?
+* automatically derive config.in values from tag (or do the opposite)
 
 ### Steps
 
