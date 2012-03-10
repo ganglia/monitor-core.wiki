@@ -54,7 +54,8 @@ cd ganglia-dist && ./bootstrap && ./configure && make dist
  * run dpkg-buildpackage
 
 If testing reveals a problem, throw away this clone, go back to the development phase and start the release process at step 1 when ready.
-6. if the tarball is good, tag the clone:
+
+6. If the tarball is good, tag the clone:
 
 ```
 git tag -s -m 'Tag v3.3.2' 3.3.2
@@ -64,9 +65,9 @@ git push --tags
 ```
 sha256sum ganglia-3.3.2.tar.gz
 ```
-8. upload the tarball to sourceforge or github download page
-9. update other web sites (e.g. ganglia.info)
-10. announce it on the mailing list, publish
+8. Upload the tarball to sourceforge or github download page
+9. Update other web sites (e.g. ganglia.info)
+10. Announce it on the mailing list, publish
 
  * the checksum,
  * the commit number of the tag,
