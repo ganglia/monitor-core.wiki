@@ -16,16 +16,16 @@ In the steps below, examples are given for building a 3.3.2 release.
 1. review the changes from the last release (git diff 3.3.1 3.3.2) -
 look for anything that might impact binary compatibility with existing
 3rd party modules, etc
-
 2. run git log (from the previous release) and note all the changes, add
 them to the changelog (where is it now?  couldn't find it in git for
 monitor-core)
-
 3. update monitor-core/configure.in, in particular:
 
-   GANGLIA_MAJOR_VERSION=3
-   GANGLIA_MINOR_VERSION=3
-   GANGLIA_MICRO_VERSION=2
+```
+GANGLIA_MAJOR_VERSION=3
+GANGLIA_MINOR_VERSION=3
+GANGLIA_MICRO_VERSION=2
+```
 
 and commit that change together with change log:
 
@@ -40,26 +40,20 @@ and commit that change together with change log:
 
    git clone git://github/ganglia ganglia-dist
    cd ganglia-dist && ./bootstrap && ./configure && make dist
-
 5. test the tarball
  * extract to /tmp, run configure, make DESTDIR=/tmp/ganglia-test, ldd /tmp/ganglia-test/.../gmond, ...
  * run rpmbuild on the tarball
  * test on OpenCSW somehow?
  * run dpkg-buildpackage
-
 6. if the tarball is good, tag the clone
 
    git tag -s -m 'Tag v3.3.2' 3.3.2
    git push --tags
-
 7. get a checksum of the tarball
 
    sha256sum ganglia-3.3.2.tar.gz
-
 8. upload the tarball to sourceforge
-
 9. announce it on the mailing list, publish both the checksum and the
 commit number of the tag, sign the email with the same PGP key used to tag
-
 10. update other web sites (e.g. ganglia.info)
 
