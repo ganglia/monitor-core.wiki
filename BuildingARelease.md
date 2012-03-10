@@ -47,12 +47,13 @@ git clone git://github/ganglia ganglia-dist
 cd ganglia-dist && ./bootstrap && ./configure && make dist
 ```
 5. test the tarball
+
  * extract to /tmp, run configure, make DESTDIR=/tmp/ganglia-test, ldd /tmp/ganglia-test/.../gmond, ...
  * run rpmbuild on the tarball
  * test on OpenCSW somehow?
  * run dpkg-buildpackage
-
 6. if the tarball is good, tag the clone
+
 ```
 git tag -s -m 'Tag v3.3.2' 3.3.2
 git push --tags
