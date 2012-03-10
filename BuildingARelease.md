@@ -1,73 +1,65 @@
-
-=== Pending changes to build and release system ===
+### Pending changes to build and release system
 
 Please be aware that these things may change in future releases:
 
  * libmetrics/configure.in is to be merged into the main configure.in (on dpocock branch)
  * tighten the integration between the new Ganglia web code and the monitor-core repo
   * currently in different repos
- * script to automate the process of making a release
+ * script to automate the process of making a release (automate the steps in this doc)
+  * maybe start with a script to automate testing the tarball?
  * automatically derive config.in values from tag (or do the opposite)
 
-=== Steps ===
+### Steps
 
 In the steps below, examples are given for building a 3.3.2 release.
 
-a) review the changes from the last release (git diff 3.3.1 3.3.2) -
+1. review the changes from the last release (git diff 3.3.1 3.3.2) -
 look for anything that might impact binary compatibility with existing
 3rd party modules, etc
 
-b) run git log (from the previous release) and note all the changes, add
+2. run git log (from the previous release) and note all the changes, add
 them to the changelog (where is it now?  couldn't find it in git for
 monitor-core)
 
-c) update monitor-core/configure.in, in particular:
+3. update monitor-core/configure.in, in particular:
 
-{{{
-GANGLIA_MAJOR_VERSION=3
-GANGLIA_MINOR_VERSION=3
-GANGLIA_MICRO_VERSION=2
-}}}
+   GANGLIA_MAJOR_VERSION=3
+   GANGLIA_MINOR_VERSION=3
+   GANGLIA_MICRO_VERSION=2
 
 and commit that change together with change log:
 
-git add configure.in Changelog
-git commit -m 'Prepare v3.3.2 release'
-git push
+   git add configure.in Changelog
+   git commit -m 'Prepare v3.3.2 release'
+   git push
 
-d) build a tarball:
+4. build a tarball:
  * clone the repo into a fresh directory (necessary to prove that there are no untracked files, uncommitted changes or local hacks to the autotools generated files in the tree)
  * bootstrap
  * build a tarball:
 
-{{{
-git clone git://github/ganglia ganglia-dist
-cd ganglia-dist && ./bootstrap && ./configure && make dist
-}}}
+   git clone git://github/ganglia ganglia-dist
+   cd ganglia-dist && ./bootstrap && ./configure && make dist
 
-e) test the tarball
+5. test the tarball
  * extract to /tmp, run configure, make DESTDIR=/tmp/ganglia-test, ldd /tmp/ganglia-test/.../gmond, ...
  * run rpmbuild on the tarball
  * test on OpenCSW somehow?
  * run dpkg-buildpackage
 
-f) if the tarball is good, tag the clone
+6. if the tarball is good, tag the clone
 
-{{{
-git tag -s -m 'Tag v3.3.2' 3.3.2
-git push --tags
-}}}
+   git tag -s -m 'Tag v3.3.2' 3.3.2
+   git push --tags
 
-g) get a checksum of the tarball
+7. get a checksum of the tarball
 
-{{{
-sha256sum ganglia-3.3.2.tar.gz
-}}}
+   sha256sum ganglia-3.3.2.tar.gz
 
-h) upload the tarball to sourceforge
+8. upload the tarball to sourceforge
 
-i) announce it on the mailing list, publish both the checksum and the
+9. announce it on the mailing list, publish both the checksum and the
 commit number of the tag, sign the email with the same PGP key used to tag
 
-j) update other web sites (e.g. ganglia.info)
+10. update other web sites (e.g. ganglia.info)
 
