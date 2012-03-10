@@ -68,7 +68,9 @@ git push --tags
 sha256sum ganglia-3.3.2.tar.gz
 ```
 8. Upload the tarball to sourceforge or github download page.
+
 9. Update other web sites (e.g. ganglia.info).
+
 10. Announce it on the mailing list, publish:
 
  * the checksum,
