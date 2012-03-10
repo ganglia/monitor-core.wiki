@@ -36,6 +36,7 @@ git add configure.in Changelog
 git commit -m 'Prepare v3.3.2 release'
 git push
 ```
+
 4. build a tarball:
  * clone the repo into a fresh directory (necessary to prove that there are no untracked files, uncommitted changes or local hacks to the autotools generated files in the tree)
  * bootstrap
