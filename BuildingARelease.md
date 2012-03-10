@@ -52,6 +52,7 @@ cd ganglia-dist && ./bootstrap && ./configure && make dist
  * run rpmbuild on the tarball
  * test on OpenCSW somehow?
  * run dpkg-buildpackage
+
 6. if the tarball is good, tag the clone
 
 ```
@@ -64,8 +65,10 @@ sha256sum ganglia-3.3.2.tar.gz
 ```
 8. upload the tarball to sourceforge or github download page?
 9. announce it on the mailing list, publish
+
  * the checksum,
  * the commit number of the tag,
  * sign the email with the same PGP key used to tag
+
 10. update other web sites (e.g. ganglia.info)
 
