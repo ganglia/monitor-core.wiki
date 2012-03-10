@@ -65,12 +65,13 @@ git push --tags
 ```
 sha256sum ganglia-3.3.2.tar.gz
 ```
-8. upload the tarball to sourceforge or github download page?
-9. announce it on the mailing list, publish
+8. upload the tarball to sourceforge or github download page
+
+9. update other web sites (e.g. ganglia.info)
+
+10. announce it on the mailing list, publish
 
  * the checksum,
  * the commit number of the tag,
  * sign the email with the same PGP key used to tag
-
-10. update other web sites (e.g. ganglia.info)
-
+ * download links (link to the file list, not directly to the tarball, so that someone clicking the link will see any more recent tarballs)
