@@ -53,7 +53,9 @@ cd ganglia-dist && ./bootstrap && ./configure && make dist
  * test on OpenCSW somehow?
  * run dpkg-buildpackage
 
-6. if the tarball is good, tag the clone
+If testing reveals a problem, throw away this clone, go back to the development phase and start the release process at step 1 when ready.
+
+6. if the tarball is good, tag the clone:
 
 ```
 git tag -s -m 'Tag v3.3.2' 3.3.2
