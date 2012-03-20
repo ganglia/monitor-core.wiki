@@ -44,11 +44,19 @@ git push
 
 ```
 git clone git://github/ganglia ganglia-dist
-cd ganglia-dist && ./bootstrap && ./configure && make dist
+cd ganglia-dist
+git submodule init
+git submodule update
+./bootstrap
+./configure
+make dist
 ```
 5. test the tarball
 
- * extract to /tmp, run configure, make DESTDIR=/tmp/ganglia-test, ldd /tmp/ganglia-test/.../gmond, ...
+ * extract to /tmp/something
+ * cd /tmp/something
+ * diff tree content (find /tmp/something -type f) against the content of the previous release tarball (tar tzf)
+ * run configure, make DESTDIR=/tmp/ganglia-test, ldd /tmp/ganglia-test/.../gmond, ...
  * run rpmbuild on the tarball
  * test on OpenCSW somehow?
  * run dpkg-buildpackage
