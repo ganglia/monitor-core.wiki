@@ -43,7 +43,7 @@ git push
  * build a tarball:
 
 ```
-git clone git://github/ganglia ganglia-dist
+git clone ssh://git@github.com/ganglia/monitor-core.git ganglia-dist
 cd ganglia-dist
 git submodule init
 git submodule update
