@@ -40,7 +40,7 @@ git push
 
  * clone the repo into a fresh directory (necessary to prove that there are no untracked files, uncommitted changes or local hacks to the autotools generated files in the tree)
  * bootstrap
- * build a tarball:
+ * build a tarball (if you have limited net access, edit the `.gitmodules` file to use ssh before running `git submodule init`):
 
 ```
 git clone ssh://git@github.com/ganglia/monitor-core.git ganglia-dist
