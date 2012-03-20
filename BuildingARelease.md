@@ -9,6 +9,17 @@ Please be aware that these things may change in future releases:
  * maybe start with a script to automate testing the tarball?
 * automatically derive config.in values from tag (or do the opposite)
 
+### System requirements
+
+* Releases are built on Debian squeeze (specifically, an amd64 64 bit machine)
+* The most convenient way to replicate the environment is:
+
+```
+apt-get install autoconf automake libtool ncompress make gcc git
+```
+
+* Other packages may also be needed: please add them to the list above
+
 ### Steps
 
 In the steps below, examples are given for building a 3.3.2 release.
