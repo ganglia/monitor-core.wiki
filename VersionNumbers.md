@@ -32,3 +32,7 @@
  * Such tags are not intended for building supported binary packages
   * People can build binary packages and install them, but may have to force remove them before installing a later release
  * However, these tags can be used to give the community an opportunity to sanity check the tarball, which is quite useful when autotools stuff is changed
+
+### Useful links
+
+* http://fedoraproject.org/wiki/Tools/RPM/VersionComparison
