@@ -1,4 +1,3 @@
-
 ### Background
 
 * Source code:
@@ -25,7 +24,7 @@
 * From past discussions on the subject, it has been agreed that:
  * each release candidate should have a version number in the format Major.Minor.Revision
  * after tagging, the release is not immediately advertised, it is made available in a `pre-release' download page.
- * It should be considered a release candidate for some period (maybe 7 days) while it is tested (e.g. test the tarball with rpmbuilt, mgar)
+ * It should be considered a release candidate for some period (maybe 7 days) while it is tested (e.g. test the tarball with rpmbuild, mgar)
  * after some testing, the same tarball is then moved to the official download page and advertised on the mailing lists
  * when it becomes official, the version number is not changed in any way, there is no new tag, etc (Ganglia does not build ganglia-3.1.7rc123.tar.gz, for example)
 * Git makes it easy to use tags, almost like bookmarks in the web browser
