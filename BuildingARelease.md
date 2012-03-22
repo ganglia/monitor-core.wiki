@@ -32,7 +32,11 @@ look for anything that might impact binary compatibility with existing
 them to the changelog (where is it now?  couldn't find it in git for
 monitor-core)
 
-3. update monitor-core/configure.in, in particular:
+3. update ganglia-web/Makefile for the new release number and tag it
+
+4. update the pointer in monitor-core/web to point to that release tag
+
+5. update monitor-core/configure.in, in particular:
 
 ```
 GANGLIA_MAJOR_VERSION=3
@@ -47,7 +51,7 @@ git add configure.in Changelog
 git commit -m 'Prepare v3.3.2 release'
 git push
 ```
-4. build a tarball:
+6. build a tarball:
 
  * clone the repo into a fresh directory (necessary to prove that there are no untracked files, uncommitted changes or local hacks to the autotools generated files in the tree)
  * bootstrap
@@ -62,7 +66,7 @@ git submodule update
 ./configure
 make dist
 ```
-5. test the tarball
+7. test the tarball
 
  * extract to /tmp/something
  * cd /tmp/something
@@ -76,21 +80,21 @@ If testing reveals a problem, throw away this clone, go back to the development 
 ```
 ganglia-3.3.2.tar.gz
 ```
-6. If the tarball is good, tag the clone:
+8. If the tarball is good, tag the clone:
 
 ```
 git tag -s -m 'Tag v3.3.2' 3.3.2
 git push --tags
 ```
-7. get a checksum of the tarball
+9. get a checksum of the tarball
 ```
 sha256sum ganglia-3.3.2.tar.gz
 ```
-8. Upload the tarball to sourceforge or github download page.
+10. Upload the tarball to sourceforge or github download page.
 
-9. Update other web sites (e.g. ganglia.info).
+11. Update other web sites (e.g. ganglia.info).
 
-10. Announce it on the mailing list, publish:
+12. Announce it on the mailing list, publish:
 
  * the checksum,
  * the commit number of the tag,
