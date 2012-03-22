@@ -71,7 +71,7 @@ make dist
  * extract to /tmp/something
  * cd /tmp/something
  * diff tree content (find /tmp/something -type f) against the content of the previous release tarball (tar tzf)
- * see [ReleaseTesting](/ReleaseTesting/) for more test details
+ * see [ReleaseTesting](ReleaseTesting) for more test details
 
 If testing reveals a problem, throw away this clone, go back to the development phase and start the release process at step 1 when ready.
 ```
