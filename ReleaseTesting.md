@@ -1,4 +1,3 @@
-
 # Testing a release tarball
 
 ### Tarball sanity check
@@ -26,7 +25,7 @@
  * either way, make sure you have the opencsw source tree from SVN checked out
 * Testing a tarball
 ```
-cd opencsw/ganglia/trunk
+cd ~/opencsw/ganglia/trunk
 svn update
 vi Makefile  (edit version number)
 mgar clean && mgar fetch && mgar makesum
