@@ -5,6 +5,9 @@ Please be aware that these things may change in future releases:
 * libmetrics/configure.in is to be merged into the main configure.in (on dpocock branch)
 * tighten the integration between the new Ganglia web code and the monitor-core repo
  * currently in different repos
+ * currently web has a different Makefile/build system
+ * also consider making web entirely independent of the main project
+  * if so, web should adopt a new minor version number higher than the current Ganglia release, such that package upgrades will work
 * script to automate the process of making a release (automate the steps in this doc)
  * maybe start with a script to automate testing the tarball?
 * automatically derive config.in values from tag (or do the opposite)
@@ -24,17 +27,33 @@ apt-get install autoconf automake libtool ncompress make gcc git
 
 In the steps below, examples are given for building a 3.3.2 release.
 
-1. review the changes from the last release (git diff 3.3.1 3.3.2) -
+0. If it is a bug fix release, we only update the revision number (e.g. 3.3.1 + bug fix = 3.3.2).  In this case.  If it is a minor (e.g. 3.3.x -> 3.4.x) or major (e.g. 3.3.x -> 4.x.x) release, we must create a new release branch in git, e.g.
+
+```
+git pull
+git checkout master
+git branch release/3.4
+git checkout release/3.4
+```
+
+1. Make sure the work is done on the desired release branch, e.g.:
+
+```
+git pull
+git checkout release/3.3
+```
+
+Review the changes from the last release (git diff 3.3.1 3.3.2) -
 look for anything that might impact binary compatibility with existing
-3rd party modules, etc
+3rd party modules, etc.  Such things really should not be in a bug fix release, they should go in a minor release (as discussed above)
 
 2. run git log (from the previous release) and note all the changes, add
 them to the changelog (where is it now?  couldn't find it in git for
 monitor-core)
 
-3. update ganglia-web/Makefile for the new release number and tag it
+3. update ganglia-web/Makefile for the new release number and tag it (dpocock: this step is not necessary, as the main configure.in can now generate web/version.php)
 
-4. update the pointer in monitor-core/web to point to that release tag
+4. update the pointer in monitor-core/web to point to that release tag (dpocock: not strictly necessary, the pointer can point to any commit.  The more important thing is that the pointer should be pointing to a commit on a release branch of web)
 
 5. update monitor-core/configure.in, in particular:
 
@@ -60,6 +79,7 @@ git push
 ```
 git clone ssh://git@github.com/ganglia/monitor-core.git ganglia-dist
 cd ganglia-dist
+git checkout release/3.3
 git submodule init
 git submodule update
 ./bootstrap
