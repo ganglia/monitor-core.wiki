@@ -1,7 +1,7 @@
-
 # 3.3.x release
 
 Summary:
+
 * Provide a stable release as the base for the Ganglia book.  In particular:
  * it is the first release including the new web interface, which is covered by the book.
  * The Ganglia community is also aware of imminent deadlines for Debian, RHEL and OpenCSW distributions, and is keen to ensure that those distributions are carrying the version for the book
@@ -20,6 +20,7 @@ Priorities for 3.3.x series releases
 # 3.4.x release
 
 Summary:
+
 * Next feature release
  * Likely to carry new features developed for the web interface
 * May see changes to the strategy for the web submodule (e.g. it may separate again, and be distributed independently as v3.4.x or some higher number)
