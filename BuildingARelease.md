@@ -27,7 +27,7 @@ apt-get install autoconf automake libtool ncompress make gcc git
 
 In the steps below, examples are given for building a 3.3.2 release.
 
-0. If it is a bug fix release, we only update the revision number (e.g. 3.3.1 + bug fix = 3.3.2).  In this case.  If it is a minor (e.g. 3.3.x -> 3.4.x) or major (e.g. 3.3.x -> 4.x.x) release, we must create a new release branch in git, e.g.
+0. If it is a bug fix release, we only update the revision number (e.g. 3.3.1 + bug fix = 3.3.2).  If it is a minor (e.g. 3.3.x -> 3.4.x) or major (e.g. 3.3.x -> 4.x.x) release, we must create a new release branch in git, e.g.
 
 ```
 git pull
