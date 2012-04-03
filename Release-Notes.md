@@ -1,4 +1,4 @@
-# Version 3.3.2 (Release date planned 2012-03-01)
+# Version 3.3.5 (Release date planned 2012-04-06)
 
  * Gmetad
    * Fix for gmetad buffer overflow with metric value of DOUBLE_MAX [https://github.com/ganglia/monitor-core/pull/15]
