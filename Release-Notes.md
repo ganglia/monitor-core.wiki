@@ -1,5 +1,7 @@
 # Version 3.3.5 (Release date 2012-04-04)
 
+Summary: the 3.3.1 release was slightly broken as the correct version number wasn't embedded in configure.in with undesirable effects for some people trying to build packages.  The 3.3.5 release fixes that issue and returns to the autotools dist mechanism for consistency with prior releases.  There is a mixed bag of minor bug fixes across almost all modules as summarised in the release notes.
+
  * General
   * Return to the use of autotools (make dist) for building the release
   * Release with a valid version number in configure.in (3.3.1 was slightly broken)
