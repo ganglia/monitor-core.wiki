@@ -1,11 +1,15 @@
-# Version 3.3.5 (Release date planned 2012-04-06)
+# Version 3.3.5 (Release date 2012-04-04)
 
+ * General
+  * Return to the use of autotools (make dist) for building the release
+  * Release with a valid version number in configure.in (3.3.1 was slightly broken)
  * Gmetad
    * Fix for gmetad buffer overflow with metric value of DOUBLE_MAX [https://github.com/ganglia/monitor-core/pull/15]
  * Gmond python modules
    * multi traffic module has been replaced with multi interface which correctly reports all interfaces
  * Gmond
    * Fix for [https://github.com/ganglia/monitor-core/issues/11]
+   * Expose some useful functions in the public C API to assist module developers
 
 # Version 3.3.1 (Release date 2012-02-07)
 
