@@ -1,4 +1,15 @@
-# Version 3.3.5 (Release date 2012-04-04)
+# Release Notes / Changelog
+
+For the most accurate detail, we recommend you review the git log
+
+## Version 3.3.6 (release candidate, target release 2012-04-18)
+
+Hotfix for a memory leak discovered in certain situations
+
+ * gmond
+  * BUG327: memory leak when receive channel is not configured or not hearing any data
+
+## Version 3.3.5 (Release date 2012-04-04)
 
 Summary: the 3.3.1 release was slightly broken as the correct version number wasn't embedded in configure.in with undesirable effects for some people trying to build packages.  The 3.3.5 release fixes that issue and returns to the autotools dist mechanism for consistency with prior releases.  There is a mixed bag of minor bug fixes across almost all modules as summarised in the release notes.
 
