@@ -2,6 +2,15 @@
 
 For the most accurate detail, we recommend you review the git log
 
+## Version 3.3.7 (Release candidate, target release date 2012-04-27)
+
+Hotfix startup issues
+
+ * gmond
+  * BUG100: fails to start in Solaris zones
+  * fails to start when no address on the network interface (added retry_bind parameter)
+  * BUG321: fails to start when Solaris CPU in state FAILED (seg fault)
+
 ## Version 3.3.6 (Release date 2012-04-19)
 
 Hotfix for a memory leak discovered in certain situations
