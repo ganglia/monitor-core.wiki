@@ -2,7 +2,7 @@
 
 For the most accurate detail, we recommend you review the git log
 
-## Version 3.3.6 (release candidate, target release 2012-04-18)
+## Version 3.3.6 (Release date 2012-04-19)
 
 Hotfix for a memory leak discovered in certain situations
 
