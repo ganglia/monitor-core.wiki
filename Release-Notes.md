@@ -2,7 +2,9 @@
 
 For the most accurate detail, we recommend you review the git log
 
-## Version 3.3.7 (Release candidate, target release date 2012-04-27)
+## Version 3.4.0 (Release candidate, target release date 2012-05-16)
+
+## Version 3.3.7 (Release date 2012-05-02)
 
 Hotfix startup issues
 
