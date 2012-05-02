@@ -4,6 +4,14 @@ For the most accurate detail, we recommend you review the git log
 
 ## Version 3.4.0 (Release candidate, target release date 2012-05-16)
 
+Minor release for slightly disruptive changes
+
+ * web
+  * now distributed as a separate source tarball, web/ tree is not present in the ganglia-3.4.0 tarball
+ * gmond:
+  * setgid() and initgroups() are invoked when setuid() is invoked - gmond no longer runs in root group (there may be side-effects from this change)
+  * new UDP RX channel parameter `buffer' to set the socket buffer size - larger values can help reduce packet loss
+
 ## Version 3.3.7 (Release date 2012-05-02)
 
 Hotfix startup issues
