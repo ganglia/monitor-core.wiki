@@ -20,9 +20,10 @@ Currently, Ganglia sources are hosts, and each host is uniquely identified by it
 
 == Current status ==
 
-* gmond can receive but not send this new packet type
 * gmetric4j can send the new packet type
+* gmond can receive but not send this new packet type.  gmond also receives the original packet types, so UUID nodes and regular nodes (not sending UUID) can be mixed in the same cluster.
 * implemented in [http://www.lumicall.org Lumicall] from v1.7.2 onwards
+* the XDR format is NOT final, and could be revised again before this becomes part of a mainstream release
 
 == Getting it ==
 
