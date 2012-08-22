@@ -1,0 +1,30 @@
+
+== Introduction ==
+
+UUID support is being implemented on the branch [https://github.com/ganglia/monitor-core/tree/dpocock/uuid|dpocock/uuid]
+
+Currently, Ganglia sources are hosts, and each host is uniquely identified by it's hostname (or by the packet source IP if a hostname is not resolvable)
+
+== Why use UUID instead of hostname? ==
+
+* sometimes IP addresses and hostnames are dynamic (devices on mobile Internet, for example)
+* sometimes applications are run on different hosts in a cluster, and it is desirable to use a UUID to represent the running application instance
+* sometimes several hosts appear to have the same IP address when they are all behind a NAT gateway
+* not necessary to make any DNS lookup on each incoming packet (performance)
+
+== How it works ==
+
+* extra packet types have been defined
+* the new packet types resemble the existing packet types (since 3.1), and only differ in that the 7th bit is set (0x40) in the message format discriminator, and a UUID (128 bits) is appended to the packet
+* when gmond receives such a packet, it ignores the IP address, does not lookup the hostname, and uses the UUID (in string format) as both the hostname and the hashmap lookup key
+* when looking at the XML from gmond, the UUID appears in the HOST/@NAME attribute, the IP address appears normally
+
+== Current status ==
+
+* gmond can receive but not send this new packet type
+* gmetric4j can send the new packet type
+* implemented in [http://www.lumicall.org|Lumicall] from v1.7.2 onwards
+
+== Getting it ==
+
+* checkout the dpocock/uuid branch from git and build it manually.  It is not included in the current release tarball (3.4.0)
