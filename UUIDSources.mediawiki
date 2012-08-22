@@ -1,7 +1,6 @@
-
 == Introduction ==
 
-UUID support is being implemented on the branch [https://github.com/ganglia/monitor-core/tree/dpocock/uuid|dpocock/uuid]
+UUID support is being implemented on the branch [https://github.com/ganglia/monitor-core/tree/dpocock/uuid dpocock/uuid]
 
 Currently, Ganglia sources are hosts, and each host is uniquely identified by it's hostname (or by the packet source IP if a hostname is not resolvable)
 
@@ -23,7 +22,7 @@ Currently, Ganglia sources are hosts, and each host is uniquely identified by it
 
 * gmond can receive but not send this new packet type
 * gmetric4j can send the new packet type
-* implemented in [http://www.lumicall.org|Lumicall] from v1.7.2 onwards
+* implemented in [http://www.lumicall.org Lumicall] from v1.7.2 onwards
 
 == Getting it ==
 
