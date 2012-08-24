@@ -8,6 +8,7 @@ Currently, Ganglia sources are hosts, and each host is uniquely identified by it
 
 * sometimes IP addresses and hostnames are dynamic (devices on mobile Internet, for example)
 * sometimes applications are run on different hosts in a cluster, and it is desirable to use a UUID to represent the running application instance
+* a new UUID can be created each time a batch job is run, or each time some other long-running process is executed
 * sometimes several hosts appear to have the same IP address when they are all behind a NAT gateway
 * not necessary to make any DNS lookup on each incoming packet (performance)
 
