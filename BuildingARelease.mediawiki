@@ -38,19 +38,15 @@ If it is a bug fix release, we only update the revision number (e.g. 3.3.1 + bug
 
 ==== Make sure the work is done on the desired release branch ====
 
-<code>
-git pull
-git checkout release/3.3
-</code>
+ git pull
+ git checkout release/3.3
 
 ==== Cherry pick any fixes ====
 
 If necessary, cherry-pick any final fixes from master:
 
-<code>
-git cherry-pick xxxxxx
-git push
-</code>
+ git cherry-pick xxxxxx
+ git push
 
 where xxxxxx is the commit ID of the bug fix to cherry-pick.
 
@@ -58,9 +54,7 @@ where xxxxxx is the commit ID of the bug fix to cherry-pick.
 
 Review the changes from the last release, e.g. if the last release was 3.3.1:
 
-<code>
-git diff 3.3.1
-</code>
+ git diff 3.3.1
 
 Look for anything that might impact binary compatibility with existing
 3rd party modules, etc.  Such things really should not be in a bug fix release, they should go in a minor release (as discussed above)
@@ -75,19 +69,15 @@ monitor-core)
 
 Update monitor-core/configure.in, in particular:
 
-<code>
-GANGLIA_MAJOR_VERSION=3
-GANGLIA_MINOR_VERSION=3
-GANGLIA_MICRO_VERSION=2
-</code>
+ GANGLIA_MAJOR_VERSION=3
+ GANGLIA_MINOR_VERSION=3
+ GANGLIA_MICRO_VERSION=2
 
 and commit that change together with change log:
 
-<code>
-git add configure.in Changelog
-git commit -m 'Prepare v3.3.2 release'
-git push
-</code>
+ git add configure.in Changelog
+ git commit -m 'Prepare v3.3.2 release'
+ git push
 
 ==== bootstrap, build a tarball, test it ====
 
@@ -95,9 +85,7 @@ The git2dist tool automates all of these tedious steps now
 
 It can be run like so:
 
-<code>
-~/ws/git2dist/git2dist git2dist.rc 3.3.2
-</code>
+ ~/ws/git2dist/git2dist git2dist.rc 3.3.2
 
 * It will do a fresh clone from github and build from there to make sure everything is really on github
 * It does the bootstrap
@@ -118,10 +106,8 @@ If testing reveals a problem, throw away this clone, go back to the development 
 
 If the tarball is good, tag the clone that was made by git2dist:
 
-<code>
-git tag -s -m 'Tag v3.3.2' 3.3.2
-git push --tags
-</code>
+ git tag -s -m 'Tag v3.3.2' 3.3.2
+ git push --tags
 
 ==== Upload ====
 
