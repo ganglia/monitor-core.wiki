@@ -7,7 +7,7 @@ Please be aware that these things may change in future releases:
 ** currently in different repos
 ** currently web has a different Makefile/build system
 ** also consider making web entirely independent of the main project
-**** if so, web should adopt a new minor version number higher than the current Ganglia release, such that package upgrades will work
+*** if so, web should adopt a new minor version number higher than the current Ganglia release, such that package upgrades will work
 * automatically derive config.in values from tag (or do the opposite)
 
 === System requirements ===
