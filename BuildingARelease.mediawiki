@@ -22,7 +22,7 @@ apt-get install autoconf automake libtool ncompress make gcc git
 * Other packages may also be needed: please add them to the list above
 * As of 3.3.7, the git2dist tool is used, fetch it like so:
 
-<code>
+ <code>
 mkdir ~/ws
 git clone git://git.code.sf.net/p/git2dist/code ~/ws/git2dist
 </code>
