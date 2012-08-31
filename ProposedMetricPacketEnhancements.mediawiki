@@ -1,0 +1,16 @@
+= Proposed enhancements to the XDR UDP metric packets =
+
+== High-level requirements and possibilities ==
+
+* include a source UUID representing the source host
+* security
+ * include an authentication digest similar to the 4 byte signature on SRTP packets
+ * encryption of the packets
+* network efficiency
+ * combine multiple metric values into a single UDP packet up to the permitted MTU
+* metric namespace
+ * support for arrays of metrics (e.g. cpu[0], cpu[1])
+ * support for metric hierarchy/tree structure
+ * possible use of a UUID instead of a metric name for each metric
+
+
