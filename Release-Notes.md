@@ -14,6 +14,11 @@ Improvements
 Bug fixes
   * Reduce CPU utilization when running in deaf mode https://github.com/ganglia/monitor-core/pull/94
 
+## Version 3.5.0 (Release date 2013-02-14)
+
+  * gmond uses a separate thread to service gmetad requests. This should improve performance
+  * Updates to a number of core Python collection modules
+
 ## Version 3.4.0 (Release date 2012-05-24)
 
 Minor release for slightly disruptive changes
