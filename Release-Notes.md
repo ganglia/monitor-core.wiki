@@ -9,6 +9,7 @@ Improvements
   * Forward Graphite metrics over UDP for increased scalability https://github.com/ganglia/monitor-core/pull/101
   * Configurable graphite prefix https://github.com/ganglia/monitor-core/pull/99
   * Memcached publish support - export metrics into memcached https://github.com/ganglia/monitor-core/pull/78
+  * Improve metric summarization performance under heavy load - https://github.com/ganglia/monitor-core/pull/92
 
 Bug fixes
   * Reduce CPU utilization when running in deaf mode https://github.com/ganglia/monitor-core/pull/94
