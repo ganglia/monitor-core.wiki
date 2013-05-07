@@ -2,6 +2,17 @@
 
 For the most accurate detail, we recommend you review the git log
 
+## Version 3.6.0 (Release date 2013-05-07)
+
+Improvements
+  * Add ability to gzip XML output in gmond https://github.com/ganglia/monitor-core/pull/80 / https://github.com/ganglia/monitor-core/pull/103
+  * Forward Graphite metrics over UDP for increased scalability https://github.com/ganglia/monitor-core/pull/101
+  * Configurable graphite prefix https://github.com/ganglia/monitor-core/pull/99
+  * Memcached publish support - export metrics into memcached https://github.com/ganglia/monitor-core/pull/78
+
+Bug fixes
+  * Reduce CPU utilization when running in deaf mode https://github.com/ganglia/monitor-core/pull/94
+
 ## Version 3.4.0 (Release date 2012-05-24)
 
 Minor release for slightly disruptive changes
