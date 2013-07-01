@@ -1,4 +1,4 @@
-# EC2 Disocovery
+# EC2 Discovery
 
 ## Ganglia and EC2
 
