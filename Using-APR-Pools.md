@@ -10,8 +10,13 @@ As an example, the caller might know that the app will exit upon the function's 
 * Whenever an unbounded iteration occurs, a subpool should be used. The general pattern is:
 
 ```C
-    subpool = apr_create_subpool(pool); for (i = 0; i < n; ++i) { apr_pool_clear(subpool);
-    do_operation(..., subpool); } apr_pool_destroy(subpool);
+    subpool = apr_create_subpool(pool);
+    for (i = 0; i < n; ++i) {
+      apr_pool_clear(subpool);
+
+      do_operation(..., subpool);
+    }
+    apr_pool_destroy(subpool);
 ````
 
 This pattern prevents the 'pool' from growing unbounded and consuming all of memory. Note that it is slightly more optimal to clear the pool on loop-entry. This pattern also allows for a 'continue' to occur within the loop, yet still ensure the pool will be cleared.
