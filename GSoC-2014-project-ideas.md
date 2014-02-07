@@ -11,7 +11,7 @@ Students:
 
 ## RRDtool plugin for R project statistics (Data Science, Statistics)
 
-* Potential mentors
+* Mentors
  * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book](http://shop.oreilly.com/product/0636920025573.do), previously mentored two projects under [Debian](http://www.debian.org)
 * Development of an [R project](http://www.r-project.org) plugin for reading an [RRDtool](http://www.rrdtool.org) data file
 * Statistical analysis of network performance data
