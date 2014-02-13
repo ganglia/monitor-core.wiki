@@ -22,3 +22,10 @@ Students:
 * Integration with Ganglia web reports
 * Advanced: use AI techniques to make predictions about network growth, performance bottlenecks or deviations from normal behavior
 
+## Gweb enhancements for NVIDIA GPU monitoring
+
+* Mentors
+ * Bernard Li
+* NVIDIA GPU metrics can be collected via [NVIDIA gmond plugin](https://github.com/ganglia/gmond_python_modules/tree/master/gpu/nvidia), but they are currently not very well visualized via Gweb
+* The goal of this project is to clean up the web code and come up with a good way to visualize these metrics for a large cluster
+* Required skills: PHP, jQuery, Python
