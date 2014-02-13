@@ -42,3 +42,22 @@ The task:
 Mentors:
 * Ben Hartshorne (http://ben.hartshorne.net) - long time ganglia metric contributor
 * Someone familiar with the ganglia core needed
+
+## Internal Ganglia server metrics
+
+It's slightly ironic that a metric collection system does not produce performance metrics of its own. The ganglia server daemon suffers performance degradation under extreme load and having internal metrics would greatly improve the ability to diagnose these issues and increase the scalability of the server daemon.
+
+The task:
+* add an endpoint to the gmetad daemon. a simple TCP listener would do.
+* the listener would responded to a "STAT" request with a JSON encoded list of internal metrics
+* these internal metrics would include things like:
+  * general info about the server, eg. version number, uptime, ports numbers listening on
+  * number of clusters, hosts and metrics collected
+  * memory and cpu consumption information
+  * number of rrd writes
+  * number of metric forwarded to other tools eg. graphite, riemann
+  
+* Mentors:
+  * Nick Satterly (http://github.com/satterly) - Ganglia core committer and many other monitoring projects
+
+* Required skills: C, TCP/IP
