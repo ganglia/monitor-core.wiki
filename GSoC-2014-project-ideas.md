@@ -29,3 +29,16 @@ Students:
 * NVIDIA GPU metrics can be collected via [NVIDIA gmond plugin](https://github.com/ganglia/gmond_python_modules/tree/master/gpu/nvidia), but they are currently not very well visualized via Gweb
 * The goal of this project is to clean up the web code and come up with a good way to visualize these metrics for a large cluster
 * Required skills: PHP, jQuery, Python
+
+## Create cluster-wide metric aggregation for arbitrary metrics
+
+Right now, the cluster view shows overall metrics for the cluster above all the individual hosts. It sums load, memory, and network and averages CPU. It would be useful to also have aggregated metrics for many or all other metrics represented in the cluster. One method of doing this at the moment is via an Aggregated Graph. These graphs can be added to views and achieve much of the benefit of aggregating metrics at the cluster level. However, aggregate graphs lose their efficacy in an environment with high machine turnover, such as in an Amazon Auto Scaling Group. As machines leave the cluster, their historic metrics are no longer counted in the aggregate graphs, giving you historic values that are drastically low. By aggregating metrics and storing the aggregated value at a cluster level, this problem goes away.
+
+The task:
+* create a method for aggregating some or all metrics present in a cluster at the cluster level. 
+** include a method for specifying the aggregating function to use (sum, average, min, max)
+* add the aggregated metrics to the cluster view below the individual hosts in the cluster or create a pseudo-host named 'all-$clustername' and store all the aggregated metrics there.
+
+Mentors:
+* Ben Hartshorne (http://ben.hartshorne.net) - long time ganglia metric contributor
+* Someone familiar with the ganglia core needed
