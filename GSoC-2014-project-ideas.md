@@ -61,3 +61,19 @@ The task:
   * Nick Satterly (http://github.com/satterly) - Ganglia core committer and many other monitoring projects
 
 * Required skills: C, TCP/IP
+
+## API
+
+Allowing internals of gmetad/gmond to be exposed via a REST-ful interface, both for the purposes of monitoring, and to provide another method for data to be exchanged.
+
+The tasks:
+* Create a simple embedded REST-ful HTTP server with optional authentication
+* Support, at a minimum, the following tasks:
+  * Basic metric querying for service internals (number of queries submitted, etc)
+  * Reporting uptime and version
+  * Retrieving an object representation of some part of the metric trees
+
+* Mentors:
+  * Jeff Buchbinder (https://github.com/jbuchbinder)
+
+* Required skills: C
