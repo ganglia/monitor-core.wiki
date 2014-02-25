@@ -77,3 +77,11 @@ The tasks:
   * Jeff Buchbinder (https://github.com/jbuchbinder)
 
 * Required skills: C
+
+## Gweb enhancement: Tabular data views
+
+* Mentors
+ * Peter Piela
+* Today Gweb provides the capability to create custom views that are collections of graphs 
+* Users have requested the ability to define "realtime" tabular views that show current metric values organized in a specified row-column layout. 
+* Required skills: PHP, jQuery
