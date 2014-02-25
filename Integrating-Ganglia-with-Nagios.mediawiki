@@ -19,7 +19,7 @@ There are several ways to integrate Ganglia with alerting systems such as Nagios
 |[https://bitbucket.org/maplebed/ganglios Ganglios]
 |Python
 |
-|Standalone check scripts
+|Standalone check scripts specifically written for different types of metric such as disk
 |-
 |[https://pypi.python.org/pypi/check_ganglia_metric/ check_ganglia_metric]
 |Python
