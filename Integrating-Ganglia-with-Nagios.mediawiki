@@ -1,4 +1,3 @@
-
 There are several ways to integrate Ganglia with alerting systems such as Nagios and Icinga.  Here is a list of the projects that you can choose from:
 
 {|
@@ -6,12 +5,12 @@ There are several ways to integrate Ganglia with alerting systems such as Nagios
 !Language
 !Packaged
 !Benefits
-|+
+|-
 |[[https://github.com/ganglia/ganglia-nagios-bridge]]
 |Python
 |Debian, Ubuntu
 |Bulk loading of data to Nagios (monitors thousands of services with updates possible several times per minute)
-|+
+|-
 |[[https://github.com/ganglia/ganglia-web/wiki/Nagios-Integration][Ganglia Web Nagios script]]
 |Shell script
 |Part of ganglia-web package (Debian, Ubuntu, Fedora, etc)
