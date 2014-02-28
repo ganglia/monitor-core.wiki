@@ -2,6 +2,11 @@
 
 For the most accurate detail, we recommend you review the git log
 
+## Version 3.7.0 (Release date 2014-02-28)
+  * Add support for sending Ganglia metrics to Riemann https://github.com/ganglia/monitor-core/pull/124 and https://github.com/ganglia/monitor-core/pull/134
+  * Performance improvements for gmetad https://github.com/ganglia/monitor-core/pull/128 , https://github.com/ganglia/monitor-core/pull/129
+  * Export internal gmetad metrics https://github.com/ganglia/monitor-core/pull/135
+
 ## Version 3.6.0 (Release date 2013-05-07)
 
 Improvements
