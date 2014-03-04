@@ -18,7 +18,7 @@ There are several ways to integrate Ganglia with alerting systems such as Nagios
 |Python
 |[http://packages.debian.org/ganglia-nagios-bridge Debian], Ubuntu
 |-
-|[https://bitbucket.org/maplebed/ganglios Ganglios]
+|[https://github.com/ganglia/ganglios Ganglios]
 |Python
 |Debian build scripts available
 |}
