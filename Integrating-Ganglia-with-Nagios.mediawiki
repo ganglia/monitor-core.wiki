@@ -40,7 +40,9 @@ This script doesn't scale as well as some others; as the number of hosts Ganglia
 === ganglia-nagios-bridge ===
 ganglia-nagios-bridge is designed to use the flexibility of Nagios Passive Checks to easily push data from ganglia into nagios. You write a config file that lists all the clusters, hosts, and metrics you're interested in watching (using regular expressions), along with thresholds for WARN and CRIT. You call ganglia-nagios-bridge from cron. It reads the config file and pulls data from gmetad, extracts any metrics mentioned in the config file, and pushes the result of the check in to the appropriate directory for Nagios to consume as a passive check. 
 
-Because of the way passive checks work, this process is very fast and easy for Nagios to consume, and can therefore scale to a very large number of checks. Nagios will error on hosts it doesn't know about so it's important to keep your Nagios configuration up to date with a config for every host that your ganglia-nagios-bridge configuration file is written to report.
+Because of the way passive checks work, this process is very fast and easy for Nagios to consume, and can therefore scale to a very large number of checks.
+
+Nagios will write errors to the log file for hosts it doesn't know about so it's important to keep your Nagios configuration up to date with a config for every host that your ganglia-nagios-bridge configuration file is mapping to Nagios passive check results or the log files become harder to read.
 
 === Ganglios ===
 
