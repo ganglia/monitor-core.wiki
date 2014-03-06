@@ -12,6 +12,18 @@ Students:
 
 **Everybody: don't edit this wiki page interactively for a long time, edit your idea in a text editor first and then cut and paste it into the page quickly** - don't keep the page locked or you might find you can not submit because somebody else submitted at the same time
 
+### Brainstorm - very rough ideas without a confirmed mentor ###
+
+* MongoDB (C programming)
+ * adapt gmetad to store the cluster state to MongoDB
+ * adapt the web interface to read cluster state from MongoDB
+* Monitoring portal (HTML, PHP, JavaScript)
+ * develop a single portal that integrates Ganglia, Nagios, [LogAnalyzer](http://loganalyzer.adiscon.com) and other popular monitoring tools
+ * patch each of the individual web UIs (Ganglia, Nagios, LogAnalyzer)
+  * to link back to the portal
+  * to link to each other
+  * to expose some data, keyed by hostname, as JSON and RSS for aggregation in the portal
+
 ## RRDtool plugin for R project statistics (Data Science, Statistics)
 
 * Mentors
