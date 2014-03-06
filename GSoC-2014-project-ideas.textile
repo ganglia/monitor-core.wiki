@@ -15,7 +15,7 @@ Students:
 ### Brainstorm - very rough ideas without a confirmed mentor ###
 
 * MongoDB (C programming)
- * adapt gmetad to store the cluster state to MongoDB
+ * adapt gmetad to store the cluster state (currently exposed in an XML document) to a collection of records in MongoDB
  * adapt the web interface to read cluster state from MongoDB
 * Monitoring portal (HTML, PHP, JavaScript)
  * develop a single portal that integrates Ganglia, Nagios, [LogAnalyzer](http://loganalyzer.adiscon.com) and other popular monitoring tools
