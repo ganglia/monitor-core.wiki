@@ -108,5 +108,12 @@ The tasks:
  * Peter Piela
  * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Today Gweb provides the capability to create custom views that are collections of graphs 
-* Users have requested the ability to define "realtime" tabular views that show current metric values organized in a specified row-column layout. 
+* Users have requested the ability to define "realtime" tabular views that show current metric values organized in a specified row-column layout.
 * Required skills: PHP, jQuery
+
+## Gweb enhancement: Monitoring HPC parallel jobs
+* Monitoring HPC parallel jobs using job scheduler such as IBM LSF or Univa, and Sun Grid Engine.
+* Monitoring jobs base on cluster group name & tree.
+* Required skills: PHP, jQuery
+
+
