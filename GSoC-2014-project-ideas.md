@@ -114,6 +114,6 @@ The tasks:
 ## Gweb enhancement: Monitoring HPC parallel jobs
 * Monitoring HPC parallel jobs using job scheduler such as IBM LSF or Univa, and Sun Grid Engine.
 * Monitoring jobs base on cluster group name & tree.
-* Required skills: PHP,Python jQuery
+* Required skills: PHP,Python, jQuery
 
 
