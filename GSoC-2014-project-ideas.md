@@ -112,7 +112,7 @@ The tasks:
 * Required skills: PHP, jQuery
 
 ## Gweb enhancement: Monitoring HPC parallel jobs
-* Mentors
+* Mentor
  * Walid Harbi ​Linkedin: http://goo.gl/3eJ9UI
  * Contact by email and CC the [ganglia-general email list]
 (https://lists.sourceforge.net/lists/listinfo/ganglia-general)
