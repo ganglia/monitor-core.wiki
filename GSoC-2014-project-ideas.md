@@ -112,6 +112,10 @@ The tasks:
 * Required skills: PHP, jQuery
 
 ## Gweb enhancement: Monitoring HPC parallel jobs
+* Mentors
+ * Walid Harbi ​Linkedin: http://goo.gl/3eJ9UI
+ * Contact by email and CC the [ganglia-general email list]
+(https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Monitoring HPC parallel jobs using job scheduler such as IBM LSF or Univa, and Sun Grid Engine.
 * Monitoring jobs base on cluster group name & tree.
 * Required skills: PHP,Python, jQuery
