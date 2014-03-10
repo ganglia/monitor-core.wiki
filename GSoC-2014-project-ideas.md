@@ -81,12 +81,13 @@ The task:
   * memory and cpu consumption information
   * number of rrd writes
   * number of metric forwarded to other tools eg. graphite, riemann
+* develop a web page that can query for the metrics (using Javascript JSONP callbacks) and display them in a visually useful way (either via a simple table or graphically)
   
 * Mentors:
   * Nick Satterly (http://github.com/satterly) - Ganglia core committer and many other monitoring projects
   * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 
-* Required skills: C, TCP/IP
+* Required skills: C, TCP/IP for gmetad, Javascript/JQuery for web development
 
 ## API
 
