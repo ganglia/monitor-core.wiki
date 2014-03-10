@@ -31,7 +31,10 @@ Students:
 (http://shop.oreilly.com/product/0636920025573.do), previously mentored two projects under [Debian](http://www.debian.org)
  * [Tobias Oetiker](http://tobi.oetiker.ch) - author of [RRDtool](http://www.rrdtool.org)
  * Contact us by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
-* Development of an [R project](http://www.r-project.org) plugin for reading an [RRDtool](http://www.rrdtool.org) data file
+* Development of a plugin for importing [RRDtool](http://www.rrdtool.org) data efficiently into one of these popular analysis tools:
+  * [R project extension](http://www.r-project.org) for reading RRD files - see some of these [similar modules for other binary file formats](http://cran.r-project.org/doc/manuals/r-release/R-data.html#Binary-data-formats), one of them may provide a useful template
+  * [Apache Pig load/store functionality](http://pig.apache.org/docs/r0.7.0/piglatin_ref2.html#Load%2FStore+Functions) - make a loader class for RRD files
+  * [Weka machine learning](http://www.cs.waikato.ac.nz/ml/weka/) - see the API weka.core.convertors for examples
 * Statistical analysis of network performance data
 * Integration with Ganglia web reports
 * Advanced: use AI techniques to make predictions about network growth, performance bottlenecks or deviations from normal behavior
