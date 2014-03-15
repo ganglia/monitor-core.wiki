@@ -24,20 +24,75 @@ Students:
   * to link to each other
   * to expose some data, keyed by hostname, as JSON and RSS for aggregation in the portal
 
-## RRDtool plugin for R project statistics (Data Science, Statistics)
+## RRDtool data access from data analysis frameworks (Data Science, Statistics)
 
 * Mentors
  * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
 (http://shop.oreilly.com/product/0636920025573.do), previously mentored two projects under [Debian](http://www.debian.org)
  * [Tobias Oetiker](http://tobi.oetiker.ch) - author of [RRDtool](http://www.rrdtool.org)
  * Contact us by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
-* Development of a plugin for importing [RRDtool](http://www.rrdtool.org) data efficiently into one of these popular analysis tools:
-  * [R project extension](http://www.r-project.org) for reading RRD files - see some of these [similar modules for other binary file formats](http://cran.r-project.org/doc/manuals/r-release/R-data.html#Binary-data-formats), one of them may provide a useful template
-  * [Apache Pig load/store functionality](http://pig.apache.org/docs/r0.7.0/piglatin_ref2.html#Load%2FStore+Functions) - make a loader class for RRD files
-  * [Weka machine learning](http://www.cs.waikato.ac.nz/ml/weka/) - see the API weka.core.convertors for examples
+* Development of a plugin for importing [RRDtool](http://www.rrdtool.org) data efficiently into one or more of these popular analysis tools:
+  * [R project extension](http://www.r-project.org) for reading RRD files - see some of these [similar modules for other binary file formats](http://cran.r-project.org/doc/manuals/r-release/R-data.html#Binary-data-formats), one of them may provide a useful template (C programming)
+  * [Apache Pig load/store functionality](http://pig.apache.org/docs/r0.7.0/piglatin_ref2.html#Load%2FStore+Functions) - make a loader class for RRD files (Java)
+  * [Weka machine learning](http://www.cs.waikato.ac.nz/ml/weka/) - see the API weka.core.convertors for examples (Java)
 * Statistical analysis of network performance data
 * Integration with Ganglia web reports
 * Advanced: use AI techniques to make predictions about network growth, performance bottlenecks or deviations from normal behavior
+
+## Warehousing data from monitoring tools (Data Science, NoSQL)
+
+* Mentors
+ * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
+* Skills
+ * C programming and possibly Python
+* Systematically storing data from various monitoring tools into a MongoDB database
+* The [rsyslog-ommongodb](MongoDB driver for rsyslog) already does this for syslog events, it is suggested that any student applying for this project should try it out, it is very easy to set up
+* The student will then do the same thing (possibly referring to that rsyslog source code for ideas) for other data sources:
+ * the XML network state created by Ganglia gmetad - can this be generated in JSON format and stored to MongoDB?
+ * service state events from Nagios
+
+## Web portal integrating popular monitoring tools
+
+* Mentors
+ * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
+* Skills
+ * PHP or Python Flask
+ * JavaScript, jQuery, bootstrap
+* There are many popular monitoring tools with web interfaces:
+ * Ganglia: for gathering performance metrics
+ * Nagios: for checking services are working
+ * LogAnalyzer: for inspecting log messages from machines and processes in a network
+* Each tool has its own web interface
+* This project would involve trying to unify the web interfaces
+ * When the user clicks a hostname in any of these web tools, show them a popup with links to the pages about that host in the other tools
+ * Adapt each tool to expose some data using REST
+ * Create a portal that gathers the REST data from individual tools and displays a unified page for a given host or service
+
+## Improving integration between Ganglia and Nagios (Python)
+
+* Mentors
+ * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
+* Skills
+ * Python
+* Improve the [Ganglia Nagios Bridge](https://github.com/ganglia/ganglia-nagios-bridge)
+ * Refer to the issue tracker in Github for some ideas
+ * Separate the code that generates Nagios checkresults files into a standalone Python class
+ * Automatically detect the hosts that Nagios knows about and avoid writing checkresults for those that don't already exist in Nagios (possibly using MongoDB to share configuration data between Nagios and Ganglia-Nagios-Bridge)
+ * Provide a more advanced way to configure the alerting thresholds
+ * Support for thresholds that depend on multiple metrics (for example, take the total disk space and used bytes metrics and calculate the percentage used)
+
+## Improving JMXetric
+
+* Mentors
+ * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
+* Skills
+ * Java
+* Improve the [JMXetric](https://github.com/ganglia/jmxetric)
+ * Refer to the issue tracker in Github for some ideas
+ * auto-discovery of the gmond.conf settings
+ * auto-discovery of useful JMX metrics, generating a sample config file on the fly
+ * looking for a way to unify the configuration of metrics in jmxetric.xml and thresholds in the ganglia-nagios-bridge
+ * practical testing with popular Java servers such as JBoss, HornetQ, ServiceMix and Spring.  Interacting with those projects to create additional metrics in their JMX MBeans.
 
 ## NVIDIA GPU monitoring enhancements
 
