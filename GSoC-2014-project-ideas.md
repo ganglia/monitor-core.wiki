@@ -12,22 +12,10 @@ Students:
 
 **Everybody: don't edit this wiki page interactively for a long time, edit your idea in a text editor first and then cut and paste it into the page quickly** - don't keep the page locked or you might find you can not submit because somebody else submitted at the same time
 
-### Brainstorm - very rough ideas without a confirmed mentor ###
-
-* MongoDB (C programming)
- * adapt gmetad to store the cluster state (currently exposed in an XML document) to a collection of records in MongoDB
- * adapt the web interface to read cluster state from MongoDB
-* Monitoring portal (HTML, PHP, JavaScript)
- * develop a single portal that integrates Ganglia, Nagios, [LogAnalyzer](http://loganalyzer.adiscon.com) and other popular monitoring tools
- * patch each of the individual web UIs (Ganglia, Nagios, LogAnalyzer)
-  * to link back to the portal
-  * to link to each other
-  * to expose some data, keyed by hostname, as JSON and RSS for aggregation in the portal
-
 ## RRDtool data access from data analysis frameworks (Data Science, Statistics)
 
 * Mentors
- * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
+ * [Daniel Pocock](http://danielpocock.com) [email](mailto:daniel@pocock.pro) - contributor to the [awesome Ganglia book]
 (http://shop.oreilly.com/product/0636920025573.do), previously mentored two projects under [Debian](http://www.debian.org)
  * [Tobias Oetiker](http://tobi.oetiker.ch) - author of [RRDtool](http://www.rrdtool.org)
  * Contact us by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
@@ -42,7 +30,7 @@ Students:
 ## NVIDIA GPU monitoring enhancements
 
 * Mentors
- * Bernard Li
+ * [Bernard Li](mailto:bernard@vanhpc.org)
  * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * NVIDIA GPU metrics can be collected via [NVIDIA gmond plugin](https://github.com/ganglia/gmond_python_modules/tree/master/gpu/nvidia), but they are currently not very well visualized via Gweb
 * Tasks
@@ -63,7 +51,7 @@ The task:
 * add the aggregated metrics to the cluster view below the individual hosts in the cluster or create a pseudo-host named 'all-$clustername' and store all the aggregated metrics there.
 
 Mentors:
-* Ben Hartshorne (http://ben.hartshorne.net) - long time ganglia metric contributor
+* [Ben Hartshorne](http://ben.hartshorne.net) [email](ganglia@green.hartshorne.net) - long time ganglia metric contributor
 * Someone familiar with the ganglia core needed
 * Contact us by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 
@@ -84,7 +72,7 @@ The task:
 * develop a web page that can query for the metrics (using Javascript JSONP callbacks) and display them in a visually useful way (either via a simple table or graphically)
   
 * Mentors:
-  * Nick Satterly (http://github.com/satterly) - Ganglia core committer and many other monitoring projects
+  * [Nick Satterly](http://github.com/satterly) [email](mailto:nfsatterly@gmail.com) - Ganglia core committer and many other monitoring projects
   * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 
 * Required skills: C, TCP/IP for gmetad, Javascript/JQuery for web development
@@ -101,7 +89,7 @@ The tasks:
   * Retrieving an object representation of some part of the metric trees
 
 * Mentors:
-  * Jeff Buchbinder (https://github.com/jbuchbinder)
+  * [Jeff Buchbinder](https://github.com/jbuchbinder) [email](rufustfirefly@gmail.com)
   * Contact us by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 
 * Required skills: C
@@ -109,7 +97,7 @@ The tasks:
 ## Gweb enhancement: Tabular data views
 
 * Mentors
- * Peter Piela
+ * [Peter Piela](Peter.Piela@terascala.com)
  * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Today Gweb provides the capability to create custom views that are collections of graphs 
 * Users have requested the ability to define "realtime" tabular views that show current metric values organized in a specified row-column layout.
@@ -117,8 +105,8 @@ The tasks:
 
 ## Gweb enhancement: Monitoring HPC parallel jobs
 * Mentor
- * Walid Harbi ​Linkedin: http://goo.gl/3eJ9UI
- * Contact by email and CC the [ganglia-general email list]
+ * [Walid Harbi](http://goo.gl/3eJ9UI) - [email](mailto:walid.shaari@gmail.com)
+ * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 (https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Monitoring HPC parallel jobs using job scheduler such as IBM LSF or Univa, and Sun Grid Engine.
 * Monitoring jobs base on cluster group name & tree.
@@ -127,7 +115,8 @@ The tasks:
 ## Warehousing data from monitoring tools (Data Science, NoSQL)
 
 * Mentors
- * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
+ * [Daniel Pocock](http://danielpocock.com) [email](mailto:daniel@pocock.pro)
+ * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Skills
  * C programming and possibly Python
 * Systematically storing data from various monitoring tools into a MongoDB database
@@ -139,7 +128,8 @@ The tasks:
 ## Web portal integrating popular monitoring tools
 
 * Mentors
- * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
+ * [Daniel Pocock](http://danielpocock.com) [email](mailto:daniel@pocock.pro)
+ * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Skills
  * PHP or Python Flask
  * JavaScript, jQuery, bootstrap
@@ -156,7 +146,8 @@ The tasks:
 ## Improving integration between Ganglia and Nagios (Python)
 
 * Mentors
- * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
+ * [Daniel Pocock](http://danielpocock.com) [email](mailto:daniel@pocock.pro)
+ * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Skills
  * Python
 * Improve the [Ganglia Nagios Bridge](https://github.com/ganglia/ganglia-nagios-bridge)
@@ -169,7 +160,8 @@ The tasks:
 ## Improving JMXetric
 
 * Mentors
- * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
+ * [Daniel Pocock](http://danielpocock.com) [email](mailto:daniel@pocock.pro)
+ * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Skills
  * Java
 * Improve the [JMXetric](https://github.com/ganglia/jmxetric)
