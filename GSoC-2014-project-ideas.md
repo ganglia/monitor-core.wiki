@@ -15,7 +15,7 @@ Students:
 ## RRDtool data access from data analysis frameworks (Data Science, Statistics)
 
 * Mentors
- * [Daniel Pocock](http://danielpocock.com) [email](mailto:daniel@pocock.pro) - contributor to the [awesome Ganglia book]
+ * [Daniel Pocock](http://danielpocock.com) ([email](mailto:daniel@pocock.pro)) - contributor to the [awesome Ganglia book]
 (http://shop.oreilly.com/product/0636920025573.do), previously mentored two projects under [Debian](http://www.debian.org)
  * [Tobias Oetiker](http://tobi.oetiker.ch) - author of [RRDtool](http://www.rrdtool.org)
  * Contact us by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
@@ -51,7 +51,7 @@ The task:
 * add the aggregated metrics to the cluster view below the individual hosts in the cluster or create a pseudo-host named 'all-$clustername' and store all the aggregated metrics there.
 
 Mentors:
-* [Ben Hartshorne](http://ben.hartshorne.net) [email](ganglia@green.hartshorne.net) - long time ganglia metric contributor
+* [Ben Hartshorne](http://ben.hartshorne.net) ([email](mailto:ganglia@green.hartshorne.net)) - long time ganglia metric contributor
 * Someone familiar with the ganglia core needed
 * Contact us by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 
@@ -72,7 +72,7 @@ The task:
 * develop a web page that can query for the metrics (using Javascript JSONP callbacks) and display them in a visually useful way (either via a simple table or graphically)
   
 * Mentors:
-  * [Nick Satterly](http://github.com/satterly) [email](mailto:nfsatterly@gmail.com) - Ganglia core committer and many other monitoring projects
+  * [Nick Satterly](http://github.com/satterly) ([email](mailto:nfsatterly@gmail.com)) - Ganglia core committer and many other monitoring projects
   * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 
 * Required skills: C, TCP/IP for gmetad, Javascript/JQuery for web development
@@ -89,7 +89,7 @@ The tasks:
   * Retrieving an object representation of some part of the metric trees
 
 * Mentors:
-  * [Jeff Buchbinder](https://github.com/jbuchbinder) [email](rufustfirefly@gmail.com)
+  * [Jeff Buchbinder](https://github.com/jbuchbinder) ([email](rufustfirefly@gmail.com))
   * Contact us by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 
 * Required skills: C
@@ -97,7 +97,7 @@ The tasks:
 ## Gweb enhancement: Tabular data views
 
 * Mentors
- * [Peter Piela](Peter.Piela@terascala.com)
+ * [Peter Piela](mailto:Peter.Piela@terascala.com)
  * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Today Gweb provides the capability to create custom views that are collections of graphs 
 * Users have requested the ability to define "realtime" tabular views that show current metric values organized in a specified row-column layout.
@@ -105,7 +105,7 @@ The tasks:
 
 ## Gweb enhancement: Monitoring HPC parallel jobs
 * Mentor
- * [Walid Harbi](http://goo.gl/3eJ9UI) - [email](mailto:walid.shaari@gmail.com)
+ * [Walid Harbi](http://goo.gl/3eJ9UI) - ([email](mailto:walid.shaari@gmail.com))
  * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 (https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Monitoring HPC parallel jobs using job scheduler such as IBM LSF or Univa, and Sun Grid Engine.
@@ -115,7 +115,7 @@ The tasks:
 ## Warehousing data from monitoring tools (Data Science, NoSQL)
 
 * Mentors
- * [Daniel Pocock](http://danielpocock.com) [email](mailto:daniel@pocock.pro)
+ * [Daniel Pocock](http://danielpocock.com) ([email](mailto:daniel@pocock.pro))
  * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Skills
  * C programming and possibly Python
@@ -128,7 +128,7 @@ The tasks:
 ## Web portal integrating popular monitoring tools
 
 * Mentors
- * [Daniel Pocock](http://danielpocock.com) [email](mailto:daniel@pocock.pro)
+ * [Daniel Pocock](http://danielpocock.com) ([email](mailto:daniel@pocock.pro))
  * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Skills
  * PHP or Python Flask
@@ -146,7 +146,7 @@ The tasks:
 ## Improving integration between Ganglia and Nagios (Python)
 
 * Mentors
- * [Daniel Pocock](http://danielpocock.com) [email](mailto:daniel@pocock.pro)
+ * [Daniel Pocock](http://danielpocock.com) ([email](mailto:daniel@pocock.pro))
  * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Skills
  * Python
@@ -160,7 +160,7 @@ The tasks:
 ## Improving JMXetric
 
 * Mentors
- * [Daniel Pocock](http://danielpocock.com) [email](mailto:daniel@pocock.pro)
+ * [Daniel Pocock](http://danielpocock.com) ([email](mailto:daniel@pocock.pro))
  * Contact by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 * Skills
  * Java
