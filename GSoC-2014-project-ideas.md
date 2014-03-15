@@ -39,61 +39,6 @@ Students:
 * Integration with Ganglia web reports
 * Advanced: use AI techniques to make predictions about network growth, performance bottlenecks or deviations from normal behavior
 
-## Warehousing data from monitoring tools (Data Science, NoSQL)
-
-* Mentors
- * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
-* Skills
- * C programming and possibly Python
-* Systematically storing data from various monitoring tools into a MongoDB database
-* The [rsyslog-ommongodb](MongoDB driver for rsyslog) already does this for syslog events, it is suggested that any student applying for this project should try it out, it is very easy to set up
-* The student will then do the same thing (possibly referring to that rsyslog source code for ideas) for other data sources:
- * the XML network state created by Ganglia gmetad - can this be generated in JSON format and stored to MongoDB?
- * service state events from Nagios
-
-## Web portal integrating popular monitoring tools
-
-* Mentors
- * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
-* Skills
- * PHP or Python Flask
- * JavaScript, jQuery, bootstrap
-* There are many popular monitoring tools with web interfaces:
- * Ganglia: for gathering performance metrics
- * Nagios: for checking services are working
- * LogAnalyzer: for inspecting log messages from machines and processes in a network
-* Each tool has its own web interface
-* This project would involve trying to unify the web interfaces
- * When the user clicks a hostname in any of these web tools, show them a popup with links to the pages about that host in the other tools
- * Adapt each tool to expose some data using REST
- * Create a portal that gathers the REST data from individual tools and displays a unified page for a given host or service
-
-## Improving integration between Ganglia and Nagios (Python)
-
-* Mentors
- * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
-* Skills
- * Python
-* Improve the [Ganglia Nagios Bridge](https://github.com/ganglia/ganglia-nagios-bridge)
- * Refer to the issue tracker in Github for some ideas
- * Separate the code that generates Nagios checkresults files into a standalone Python class
- * Automatically detect the hosts that Nagios knows about and avoid writing checkresults for those that don't already exist in Nagios (possibly using MongoDB to share configuration data between Nagios and Ganglia-Nagios-Bridge)
- * Provide a more advanced way to configure the alerting thresholds
- * Support for thresholds that depend on multiple metrics (for example, take the total disk space and used bytes metrics and calculate the percentage used)
-
-## Improving JMXetric
-
-* Mentors
- * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
-* Skills
- * Java
-* Improve the [JMXetric](https://github.com/ganglia/jmxetric)
- * Refer to the issue tracker in Github for some ideas
- * auto-discovery of the gmond.conf settings
- * auto-discovery of useful JMX metrics, generating a sample config file on the fly
- * looking for a way to unify the configuration of metrics in jmxetric.xml and thresholds in the ganglia-nagios-bridge
- * practical testing with popular Java servers such as JBoss, HornetQ, ServiceMix and Spring.  Interacting with those projects to create additional metrics in their JMX MBeans.
-
 ## NVIDIA GPU monitoring enhancements
 
 * Mentors
@@ -179,4 +124,58 @@ The tasks:
 * Monitoring jobs base on cluster group name & tree.
 * Required skills: PHP,Python, jQuery
 
+## Warehousing data from monitoring tools (Data Science, NoSQL)
+
+* Mentors
+ * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
+* Skills
+ * C programming and possibly Python
+* Systematically storing data from various monitoring tools into a MongoDB database
+* The [rsyslog-ommongodb](MongoDB driver for rsyslog) already does this for syslog events, it is suggested that any student applying for this project should try it out, it is very easy to set up
+* The student will then do the same thing (possibly referring to that rsyslog source code for ideas) for other data sources:
+ * the XML network state created by Ganglia gmetad - can this be generated in JSON format and stored to MongoDB?
+ * service state events from Nagios
+
+## Web portal integrating popular monitoring tools
+
+* Mentors
+ * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
+* Skills
+ * PHP or Python Flask
+ * JavaScript, jQuery, bootstrap
+* There are many popular monitoring tools with web interfaces:
+ * Ganglia: for gathering performance metrics
+ * Nagios: for checking services are working
+ * LogAnalyzer: for inspecting log messages from machines and processes in a network
+* Each tool has its own web interface
+* This project would involve trying to unify the web interfaces
+ * When the user clicks a hostname in any of these web tools, show them a popup with links to the pages about that host in the other tools
+ * Adapt each tool to expose some data using REST
+ * Create a portal that gathers the REST data from individual tools and displays a unified page for a given host or service
+
+## Improving integration between Ganglia and Nagios (Python)
+
+* Mentors
+ * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
+* Skills
+ * Python
+* Improve the [Ganglia Nagios Bridge](https://github.com/ganglia/ganglia-nagios-bridge)
+ * Refer to the issue tracker in Github for some ideas
+ * Separate the code that generates Nagios checkresults files into a standalone Python class
+ * Automatically detect the hosts that Nagios knows about and avoid writing checkresults for those that don't already exist in Nagios (possibly using MongoDB to share configuration data between Nagios and Ganglia-Nagios-Bridge)
+ * Provide a more advanced way to configure the alerting thresholds
+ * Support for thresholds that depend on multiple metrics (for example, take the total disk space and used bytes metrics and calculate the percentage used)
+
+## Improving JMXetric
+
+* Mentors
+ * [Daniel Pocock](http://danielpocock.com) - contributor to the [awesome Ganglia book]
+* Skills
+ * Java
+* Improve the [JMXetric](https://github.com/ganglia/jmxetric)
+ * Refer to the issue tracker in Github for some ideas
+ * auto-discovery of the gmond.conf settings
+ * auto-discovery of useful JMX metrics, generating a sample config file on the fly
+ * looking for a way to unify the configuration of metrics in jmxetric.xml and thresholds in the ganglia-nagios-bridge
+ * practical testing with popular Java servers such as JBoss, HornetQ, ServiceMix and Spring.  Interacting with those projects to create additional metrics in their JMX MBeans.
 
