@@ -26,7 +26,7 @@ Ganglia metrics map to Riemann events as follows:
 
 ## Buidling Gmetad with Riemann Support
 
-The native Riemann protocol is based on Google's [https://developers.google.com/protocol-buffers/docs/overview Protocol Buffers] so the `protobuf` tools and libraries need to be installed before `gmetad` will build with Riemann support.
+The native Riemann protocol is based on Google's [Protocol Buffers](https://developers.google.com/protocol-buffers/docs/overview) so the `protobuf` tools and libraries need to be installed before `gmetad` will build with Riemann support.
 
 For Debian ...
 
@@ -40,7 +40,7 @@ On RedHat, CentOS ...
     $ sudo yum install apr-devel libconfuse-devel rrdtool-devel expat-devel pcre-devel
     $ sudo yum install protobuf-compiler protobuf-c-devel  # <= required for Riemann
 
-*Note:* Add the [http://fedoraproject.org/wiki/EPEL EPEL repo] for the `protobuf` RPM packages.
+*Note:* Add the [EPEL Repo](http://fedoraproject.org/wiki/EPEL) for the `protobuf` RPM packages.
 
 Then configure and build using the `--with--riemann` option ...
 
