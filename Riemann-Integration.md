@@ -24,7 +24,7 @@ Ganglia metrics map to Riemann events as follows:
 
 **Note:** attributes with a star (*) are standard Riemann fields.
 
-## Buidling Gmetad with Riemann Support
+## Building Gmetad with Riemann Support
 
 The native Riemann protocol is based on Google's [Protocol Buffers](https://developers.google.com/protocol-buffers/docs/overview) so the `protobuf` tools and libraries need to be installed before `gmetad` will build with Riemann support.
 
