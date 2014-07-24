@@ -12,26 +12,26 @@ The advantage to this type of process is that it allows for innovation and devel
 == Current Version Branch (3.1 Release Branch) ==
 Since the current version branch will be used to produce all current releases, care should be taken to make sure that this branch remains stable. The following guidelines have been provided in order to help ensure that the current version branch remains stable.
 
-  1. All decisions to backport bug fixes or enhancements from the trunk repository to the current version branch are left to the best judgment of each individual developer.
-  1. Backport patches '''should''' be primarily bug fixes and maintenance patches.
-  1. All new features or enhancement '''should''' be presented/discussed first on the ganglia-developers mailing list prior to backporting the feature or enhancement to the current version branch.
-  1. New feature backport patches or bug fixes '''must''' '''not''' break compatibility with previous releases within the same version series.
-  1. All backport patches '''should''' have been committed to trunk first.
-  1. All releases '''must''' be produced from the current version branch.
-  1. All developers, whether currently holding commit rights or not, have the right to object to or question a committed backport based on technical reasons. The reasons for objecting to a committed backport '''should''' be for incompatibility issues (ie. the patch would cause the source code to be incompatible with previous releases within the same version series).
-  1. All coding style, instability issues, optimizations should be fixed through follow up patches rather than objections.
+#  All decisions to backport bug fixes or enhancements from the trunk repository to the current version branch are left to the best judgment of each individual developer.
+#  Backport patches '''should''' be primarily bug fixes and maintenance patches.
+#  All new features or enhancement '''should''' be presented/discussed first on the ganglia-developers mailing list prior to backporting the feature or enhancement to the current version branch.
+#  New feature backport patches or bug fixes '''must''' '''not''' break compatibility with previous releases within the same version series.
+#  All backport patches '''should''' have been committed to trunk first.
+#  All releases '''must''' be produced from the current version branch.
+#  All developers, whether currently holding commit rights or not, have the right to object to or question a committed backport based on technical reasons. The reasons for objecting to a committed backport '''should''' be for incompatibility issues (ie. the patch would cause the source code to be incompatible with previous releases within the same version series).
+#  All coding style, instability issues, optimizations should be fixed through follow up patches rather than objections.
 
 The over-arching guidelines for the current release branch is to not break backward compatibility with previously released versions within the same version series. Also to avoid introducing bug fixes or features into the current release branch that have not previously been committed to the development branch (ie. trunk). Notice the use of the word "'''Guidelines'''" rather than "Rules". In other words, please use common sense and good judgment.
 
 == Maintenance Version Branches (All Previous Version Branches Including 3.0) ==
 All maintenance branches must remain in a stable state. This will ensure that if a critical bug is found in a maintenance version of the software, a bug fix patch can be easily applied and a new release quickly produces without having to spend too much time in regression testing. The following guidelines as well as rules apply to all maintenance version branches.
 
-  1. Review-Then-Commit (RTC) rules apply to all maintenance version branches (see CTR vs. RTC below).
-  1. All backport patches '''should''' have been committed to trunk and/or the current release branch before being proposed for backport.
-  1. A brief backport proposal '''must''' be entered in the branch's STATUS file for tracking purposes.
-  1. A backport proposal '''should''' be sent to the ganglia-developers lists for notification and review by the community.
-  1. A backport proposal '''can''' be backported to the branch repository upon receiving two +1 votes by those holding binding votes.
-  1. A backport proposal '''can''' be backported to the branch repository if after 14 days from the date of the initial proposal, the proposal has not been reviewed or has not received any constructive feedback (ie. report of potential problems, regressions, bugs, deficiencies, etc.).
+#  Review-Then-Commit (RTC) rules apply to all maintenance version branches (see CTR vs. RTC below).
+#  All backport patches '''should''' have been committed to trunk and/or the current release branch before being proposed for backport.
+#  A brief backport proposal '''must''' be entered in the branch's STATUS file for tracking purposes.
+#  A backport proposal '''should''' be sent to the ganglia-developers lists for notification and review by the community.
+#  A backport proposal '''can''' be backported to the branch repository upon receiving two +1 votes by those holding binding votes.
+#  A backport proposal '''can''' be backported to the branch repository if after 14 days from the date of the initial proposal, the proposal has not been reviewed or has not received any constructive feedback (ie. report of potential problems, regressions, bugs, deficiencies, etc.).
 
 == Versioning ==
 The Ganglia project has adopted a versioning scheme that should help users to easily identify different versions of the software. The versioning scheme should also allow the Ganglia software to be easily upgradeable.
