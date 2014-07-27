@@ -6,7 +6,7 @@ Ganglia is an open-source project that grew out of the **University of Californi
 
  * [wiki:how_project_works How the Project Works]
  * [wiki:ganglia_participate How to Participate]
- * [wiki:ganglia_project Project Administration]
+ * [[Project Administration|Project-Administration]]
  * [wiki:ganglia_release_notes Current Release Notes]
  * [wiki:FAQ Ganglia FAQs]
  * [wiki:ganglia_wish-list Wish List]
