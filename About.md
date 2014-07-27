@@ -4,26 +4,26 @@ Ganglia is a scalable distributed monitoring system for high-performance computi
 
 Ganglia is an open-source project that grew out of the **University of California, Berkeley** [Millennium Project](http://www.millennium.berkeley.edu/) which was initially funded in large part by the [National Partnership for Advanced Computational Infrastructure](http://www.npaci.edu/) (NPACI)  and [National Science Foundation](http://www.nsf.gov/) RI Award EIA-9802069. NPACI is funded by the [National Science Foundation](http://www.nsf.gov/) and strives to advance science by creating a ubiquitous, continuous, and pervasive national computational infrastructure: the Grid. Current support comes from [http://www.planet-lab.org/ Planet Lab]: an open platform for developing, deploying, and accessing planetary-scale services.
 
- * [[How the Project Works|How-the-Project-Works]]
- * [wiki:ganglia_participate How to Participate]
- * [[Project Administration|Ganglia-Project]]
- * [wiki:ganglia_release_notes Current Release Notes]
+ * [[How the Project Works | How-the-Project-Works]]
+ * [[How to Participate | Ganglia Participate]]
+ * [[Project Administration | Ganglia-Project]]
+ * [[Current Release Notes | Release Notes]]
  * [wiki:FAQ Ganglia FAQs]
- * [wiki:ganglia_wish-list Wish List]
+ * [[Wish List | Ganglia Wish List]]
  * [wiki:ganglia_configuration Ganglia Installation and Configuration]
- * [wiki:ganglia_quick_start Ganglia Quick Start]
+ * [[Ganglia Quick Start | Ganglia Quick Start]]
  * Extending Gmond metric collection
     * Gmetric
-       * [wiki:gmetric_spoofing Spoofing]
+       * [[Spoofing | Gmetric Spoofing]]
     * Gmond metric modules (3.1+)
-       * [wiki:ganglia_gmond_python_modules Python]
-       * [wiki:ganglia_gmond_c_modules C]
+       * [[Python | Ganglia-GMond-Python-Modules]]
+       * [[ C | Ganglia-GMond-C-Modules]]
  * Web Frontend
-    * [wiki:web_get_vars Supported GET variables]
-    * [wiki:extend_web Extending the PHP code]
-    * [wiki:ganglia-web-2 Web "2.0" Documentation]
-    * [wiki:events Overlay Events and Events Timeline]
+    * [[Supported GET variables Web | Web-GET-Vars]]
+    * [[Extending the PHP code | Extend-Web]]
+    * [[Web "2.0" Documentation | Ganglia-Web-2]]
+    * [[Overlay Events and Events Timeline | Events]]
  * Nagios integration
-    * [wiki:ganglia_nagios_integration Integrating Nagios with Ganglia]
- * [wiki:ganglia_documents Documents and Other References]
+    * [[Integrating Nagios with Ganglia | Ganglia-Nagios-Integration ]]
+ * [[Documents and Other References | Ganglia-Documents]]
 
