@@ -99,5 +99,4 @@ Minor non-code changes may not be subject to the RTC rules when being considered
   * formatting and style fixes
   * other janitorial work which doesn't change logic
 
-[wiki:ganglia_works Previous Policy]
- 	  	 
+[wiki:ganglia_works Previous]
