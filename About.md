@@ -5,13 +5,13 @@ Ganglia is a scalable distributed monitoring system for high-performance computi
 Ganglia is an open-source project that grew out of the **University of California, Berkeley** [Millennium Project](http://www.millennium.berkeley.edu/) which was initially funded in large part by the [National Partnership for Advanced Computational Infrastructure](http://www.npaci.edu/) (NPACI)  and [National Science Foundation](http://www.nsf.gov/) RI Award EIA-9802069. NPACI is funded by the [National Science Foundation](http://www.nsf.gov/) and strives to advance science by creating a ubiquitous, continuous, and pervasive national computational infrastructure: the Grid. Current support comes from [Planet Lab](http://www.planet-lab.org/): an open platform for developing, deploying, and accessing planetary-scale services.
 
  * [[How the Project Works | How-the-Project-Works]]
- * [[How to Participate | Ganglia Participate]]
+ * [[How to Participate | Ganglia-Participate]]
  * [[Project Administration | Ganglia-Project]]
- * [[Current Release Notes | Release Notes]]
- * [wiki:FAQ Ganglia FAQs]
- * [[Wish List | Ganglia Wish List]]
- * [wiki:ganglia_configuration Ganglia Installation and Configuration]
- * [[Ganglia Quick Start | Ganglia Quick Start]]
+ * [[Current Release Notes | Release-Notes]]
+ * [[Ganglia FAQs | FAQ]]
+ * [[Wish List | Ganglia-Wish-List]]
+ * [[Ganglia Installation and Configuration | Ganglia-Configuration]]
+ * [[Ganglia Quick Start | Ganglia-Quick-Start]]
  * Extending Gmond metric collection
     * Gmetric
        * [[Spoofing | Gmetric Spoofing]]
