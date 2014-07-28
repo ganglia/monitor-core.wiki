@@ -73,7 +73,7 @@ Ubuntu 10.10 does not come with Python support for gmond fully setup.
 You will need to:
 
 -   Create /etc/ganglia/conf.d/modpython.conf and make it look like
-    [https://sourceforge.net/apps/trac/ganglia/browser/trunk/monitor-core/gmond/modules/conf.d/modpython.conf.in](/web/20130517085043/https://sourceforge.net/apps/trac/ganglia/browser/trunk/monitor-core/gmond/modules/conf.d/modpython.conf.in)
+    [https://sourceforge.net/apps/trac/ganglia/browser/trunk/monitor-core/gmond/modules/conf.d/modpython.conf.in](https://sourceforge.net/apps/trac/ganglia/browser/trunk/monitor-core/gmond/modules/conf.d/modpython.conf.in)
     - for instance:
 
     ``` {.wiki}
@@ -109,10 +109,10 @@ the correct permissions to access the files in question.
 The Ganglia distribution comes with an example Python module in
 /usr/lib(64)/ganglia/python\_modules/example.py. Alternatively, this
 file is also viewable from our SVN repository:
-[http://ganglia.svn.sourceforge.net/viewvc/ganglia/branches/monitor-core-3.1/gmond/python\_modules/example/example.py?view=markup](/web/20130517085043/http://ganglia.svn.sourceforge.net/viewvc/ganglia/branches/monitor-core-3.1/gmond/python_modules/example/example.py?view=markup).
+[http://ganglia.svn.sourceforge.net/viewvc/ganglia/branches/monitor-core-3.1/gmond/python\_modules/example/example.py?view=markup](http://ganglia.svn.sourceforge.net/viewvc/ganglia/branches/monitor-core-3.1/gmond/python_modules/example/example.py?view=markup).
 There are many more modules you can look at for inspiration in the
 github repo:
-[https://github.com/ganglia/gmond\_python\_modules](/web/20130517085043/https://github.com/ganglia/gmond_python_modules).
+[https://github.com/ganglia/gmond\_python\_modules](https://github.com/ganglia/gmond_python_modules).
 
 Example module
 --------------
@@ -223,7 +223,7 @@ must contain the following elements:
 -   format: format string of your metric
     -   Must correspond to value\_type otherwise value of your metric
         will be unpredictable (reference:
-        [http://docs.python.org/library/stdtypes.html\#string-formatting](/web/20130517085043/http://docs.python.org/library/stdtypes.html#string-formatting))
+        [http://docs.python.org/library/stdtypes.html\#string-formatting](http://docs.python.org/library/stdtypes.html#string-formatting))
 -   description: description of your metric
     -   Visible in web frontend if you hover over host metric graph
 -   groups (optional): groups your metric belongs to
@@ -380,9 +380,9 @@ Further reading
 
 Additional information about Python modules can be found in the README
 file:
-[http://ganglia.svn.sourceforge.net/viewvc/ganglia/branches/monitor-core-3.1/gmond/modules/python/README.in?view=markup](/web/20130517085043/http://ganglia.svn.sourceforge.net/viewvc/ganglia/branches/monitor-core-3.1/gmond/modules/python/README.in?view=markup)
+[http://ganglia.svn.sourceforge.net/viewvc/ganglia/branches/monitor-core-3.1/gmond/modules/python/README.in?view=markup](http://ganglia.svn.sourceforge.net/viewvc/ganglia/branches/monitor-core-3.1/gmond/modules/python/README.in?view=markup)
 
 Some helpful user-contributed resources:
 
--   [ganglia-pymodule\_skeleton](/web/20130517085043/https://github.com/hirose31/ganglia-pymodule_skeleton)
--   [pygmonlib](/web/20130517085043/http://github.com/davidbirdsong/pygmonlib)
+-   [ganglia-pymodule\_skeleton](https://github.com/hirose31/ganglia-pymodule_skeleton)
+-   [pygmonlib](http://github.com/davidbirdsong/pygmonlib)
