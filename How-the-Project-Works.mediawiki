@@ -1,5 +1,5 @@
 = Project Administration =
-For more information about how the Ganglia project functions from an administrative perspective, please see the "[wiki:ganglia_project Project Administration]" page.
+For more information about how the Ganglia project functions from an administrative perspective, please see the "[[Ganglia Project | Project Administration]]" page.
 
 = Software Release Procedure =
 This section describes how the Ganglia project expects to work within the source code repositories and release future versions of the software. It will address identifying different versions, where to find stable vs. unstable source code and how bug fixes and enhancements are committed to the source code repository for different versions of the software.
@@ -53,9 +53,9 @@ Regarding what makes it into a release, the RM is the unquestioned authority. No
 Freezing the source code repository is not necessary during a release cycle. It is the RM's responsibility to identify what changes should make it into the release. The RM may have an intermediate tag, so the RM can merge in or reject changes as they are committed to the repository's HEAD. Committers may and probably should voluntarily refrain from committing patches if they wish to ease the burden on the RM, but they are under no obligation to do so.
 
 There has been a lot of discussion around what a release should be called. The Ganglia Project has three classifications for its releases:
-  * ''Alpha'' indicates that the release is not meant for mainstream usage or may have serious problems that prohibits its use. Early snapshots or initial releases may be considered alpha quality.
-  * ''Beta'' indicates that the development branch is nearing completion and will soon ship as a GA release. This indicates that it is expected to compile and perform basic tasks. However, there may be problems with this release that inhibit its widespread adoption.
-  * ''General Availability (GA)'' indicates that this release is the best available version and is recommended for all usage. It also indicates that this release replaces all previous GA versions, and it's interfaces should remain stable throughout the life of this x.y version.
+* ''Alpha'' indicates that the release is not meant for mainstream usage or may have serious problems that prohibits its use. Early snapshots or initial releases may be considered alpha quality.
+* ''Beta'' indicates that the development branch is nearing completion and will soon ship as a GA release. This indicates that it is expected to compile and perform basic tasks. However, there may be problems with this release that inhibit its widespread adoption.
+* ''General Availability (GA)'' indicates that this release is the best available version and is recommended for all usage. It also indicates that this release replaces all previous GA versions, and it's interfaces should remain stable throughout the life of this x.y version.
 
 Finally, remember version numbers are cheap. If x.y.13 is retracted due to a flaw or prior veto or simply because of 'one more change' to add to this next release, then the RM should designate x.y.14. Don't attempt to overload an earlier tarball with additional changes, simply keep moving.
 
@@ -81,22 +81,22 @@ In order to make sure that no patches or bug fixes are lost between versions, al
 
 Anybody with commit rights has the right to propose a patch for “backport”. To propose a patch for backport an entry must be made in the STATUS file in the root of the stable release branch. The backport proposal entry should include a brief description of the proposed patch, a reference to the commited source code or source code diff in the TRUNK repository, a reference to a bugzilla bug number (if one exists) and a location for voting. The following is an example of a backport proposal entry:
 
-{{{
+ <nowiki>
   My proposed patch description here: This proposal includes doing this and that.
      "https://some.server.repository/viewcvs/link_to_the_patch"
      bugzilla: #12345
      +1: bnicholes
       0:
      -1:
-}}}
+</nowiki>
 
 Other committers are free to review the backport proposal and cast their vote. Once the proposal has received at least 2 positive votes with no negative votes, the original author of the proposal is free to commit the patch to the stable branch. Any discussion that may be required happens either on the mailing list, in bugzilla or within the STATUS file itself.
 
 Minor non-code changes may not be subject to the RTC rules when being considered for backporting. However, these changes must still be committed to the TRUNK repository first, before being considered for backport to any other repository branch. These types of changes include:
-  * minor typo fixes
-  * minor rewording for error messages
-  * documentation
-  * formatting and style fixes
-  * other janitorial work which doesn't change logic
+* minor typo fixes
+* minor rewording for error messages
+* documentation
+* formatting and style fixes
+* other janitorial work which doesn't change logic
 
 [wiki:ganglia_works Previous]
