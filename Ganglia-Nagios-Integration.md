@@ -4,7 +4,7 @@ Ganglia Nagios Integration
 Ganglia Nagios integration is a new feature that is included with
 Ganglia Web 2.2.0+. It is based on following implementation
 
-[[http://vuksan.com/linux/nagios\_scripts.html\#check\_ganglia\_metrics](/web/20120423102040/http://vuksan.com/linux/nagios_scripts.html#check_ganglia_metrics)]
+[[http://vuksan.com/linux/nagios\_scripts.html\#check\_ganglia\_metrics](http://vuksan.com/linux/nagios_scripts.html#check_ganglia_metrics)]
 
 with the exception that it uses a shell script wrapper which is more
 efficient since PHP interpreter doesn't need to be spawned each time we
