@@ -7,7 +7,7 @@ date after some years of inattention. This page details some of the main
 new features which will be available in an upcoming release.
 
 You can see these features in action right now at
-[http://fjrkr5ab.joyent.us/ganglia-2.0/](/web/20120420193515/http://fjrkr5ab.joyent.us/ganglia-2.0/).
+[http://fjrkr5ab.joyent.us/ganglia-2.0/](http://fjrkr5ab.joyent.us/ganglia-2.0/).
 
 Requirements 
 ============
@@ -38,7 +38,7 @@ Installation
 ============
 
 Latest release of Ganglia Web 2 can be downloaded from
-[https://sourceforge.net/projects/ganglia/files/gweb/](/web/20120420193515/https://sourceforge.net/projects/ganglia/files/gweb/).
+[https://sourceforge.net/projects/ganglia/files/gweb/](https://sourceforge.net/projects/ganglia/files/gweb/).
 Download the gweb tarball and unarchive it somewhere in your web tree
 then rename the resulting directory to a URL you want e.g.
 /var/www/ganglia2 (Ubuntu/Debian) or /var/www/html/ganglia2
@@ -83,7 +83,7 @@ rsync -a $DEST_DIR/conf/ /var/lib/ganglia/conf/
 You should now be able to access Ganglia in your browser by going to
 e.g.
 
-[http://server/ganglia2/](/web/20120420193515/http://server/ganglia2/)
+[http://server/ganglia2/](http://server/ganglia2/)
 
 Configuration 
 =============
@@ -131,7 +131,7 @@ most cases. If you need more flexibility than in possible given the
 syntax supported by the JSON format, then defining a graph in PHP is
 still an option. In order migrate your PHP-based graphs to Gweb2, you
 will need to [make a few
-changes](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/wiki/PhpGraphToGweb2)
+changes](http://sourceforge.net/apps/trac/ganglia/wiki/PhpGraphToGweb2)
 to your graphs as you copy them to the new install.
 
 If a given report is defined in both PHP and JSON, the PHP file takes
@@ -178,19 +178,19 @@ Graphite Integration
 If you are using the graphite integration features in GWeb2, you may add
 additional syntax to a JSON graph file to configure your graph for
 Graphite rendering. See
-[source:/trunk/branches/monitor-web-2.0/graph.d/apache\_report.json](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/browser/trunk/branches/monitor-web-2.0/graph.d/apache_report.json)
+[source:/trunk/branches/monitor-web-2.0/graph.d/apache\_report.json](http://sourceforge.net/apps/trac/ganglia/browser/trunk/branches/monitor-web-2.0/graph.d/apache_report.json)
 for an example.
 
 Examples 
 --------
 
-[source:/branches/monitor-web-2.0/graph.d](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/browser/branches/monitor-web-2.0/graph.d)
+[source:/branches/monitor-web-2.0/graph.d](http://sourceforge.net/apps/trac/ganglia/browser/branches/monitor-web-2.0/graph.d)
 contains many examples.
 
 ### Network Report 
 
 The [network
-report](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/browser/branches/monitor-web-2.0/graph.d/network_report.json)
+report](http://sourceforge.net/apps/trac/ganglia/browser/branches/monitor-web-2.0/graph.d/network_report.json)
 is a good basic example of a simple 2-line graph.
 
 ``` {.wiki}
@@ -207,12 +207,12 @@ is a good basic example of a simple 2-line graph.
 ```
 
 [![Example network report, defined via
-JSON.](/web/20120420193515im_/http://sourceforge.net/apps/trac/ganglia/raw-attachment/wiki/ganglia-web-2/network_report.png "Example network report, defined via JSON.")](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/network_report.png)
+JSON.](http://sourceforge.net/apps/trac/ganglia/raw-attachment/wiki/ganglia-web-2/network_report.png "Example network report, defined via JSON.")](http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/network_report.png)
 
 ### CPU Report 
 
 This [CPU
-report](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/browser/branches/monitor-web-2.0/graph.d/cpu_report.json)
+report](http://sourceforge.net/apps/trac/ganglia/browser/branches/monitor-web-2.0/graph.d/cpu_report.json)
 is set up for use with Graphite. Note that it would be possible to also
 define a `series` key here, and the report would work with `rrdtool` as
 well.
@@ -232,8 +232,8 @@ areaMode=stacked&max=100&colorList=3333bb,ffea00,dd0000,ff8a60,e2e2f2"
 See Also 
 --------
 
--   [http://vuksan.com/blog/2011/02/20/json-representation-for-graphs-in-ganglia/](/web/20120420193515/http://vuksan.com/blog/2011/02/20/json-representation-for-graphs-in-ganglia/)
--   [http://linux.die.net/man/1/rrdgraph\_graph](/web/20120420193515/http://linux.die.net/man/1/rrdgraph_graph)
+-   [http://vuksan.com/blog/2011/02/20/json-representation-for-graphs-in-ganglia/](http://vuksan.com/blog/2011/02/20/json-representation-for-graphs-in-ganglia/)
+-   [http://linux.die.net/man/1/rrdgraph\_graph](http://linux.die.net/man/1/rrdgraph_graph)
 
 Aggregate Graphs 
 ================
@@ -241,7 +241,7 @@ Aggregate Graphs
 Aggregate graphs allow you to overlay same metric
 
 [![Aggregate Stacked
-graph](/web/20120420193515im_/http://sourceforge.net/apps/trac/ganglia/raw-attachment/wiki/ganglia-web-2/aggregate_stack.png "Aggregate Stacked graph")](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/aggregate_stack.png)
+graph](http://sourceforge.net/apps/trac/ganglia/raw-attachment/wiki/ganglia-web-2/aggregate_stack.png "Aggregate Stacked graph")](http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/aggregate_stack.png)
 
 Views 
 =====
@@ -378,19 +378,19 @@ each result a new window will open.
 Authorization System 
 ====================
 
-[wiki:ganglia-web-2/AuthSystem](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/wiki/ganglia-web-2/AuthSystem)
+[wiki:ganglia-web-2/AuthSystem](http://sourceforge.net/apps/trac/ganglia/wiki/ganglia-web-2/AuthSystem)
 
 Using Graphite as the graphing engine 
 =====================================
 
 New in Gweb 2.0 is the ability to generate graphs using
-[Graphite](/web/20120420193515/http://graphite.wikidot.com/) as the
+[Graphite](http://graphite.wikidot.com/) as the
 graphing engine as opposed to RRDtool.
 
 First, install Graphite on the server that have direct access to the RRD
 files generated by Gmetad and RRDtool. You can follow the instructions
 found
-[here](/web/20120420193515/http://graphite.readthedocs.org/en/latest/install.html).
+[here](http://graphite.readthedocs.org/en/latest/install.html).
 
 For integration with Ganglia, you only need to install "whisper" and the
 "graphite webapp".
@@ -398,13 +398,13 @@ For integration with Ganglia, you only need to install "whisper" and the
 After Graphite has been installed, it needs to be patched to work with
 Ganglia. Get the respective patch for the version of Graphite you have
 installed
-[here](/web/20120420193515/https://github.com/vvuksan/ganglia-misc/tree/master/graphite).
+[here](https://github.com/vvuksan/ganglia-misc/tree/master/graphite).
 
 If you are using version 0.9.8 of Graphite, you might also want to apply
 the following patches:
 
--   [http://bazaar.launchpad.net/\~graphite-dev/graphite/main/diff/373](/web/20120420193515/http://bazaar.launchpad.net/~graphite-dev/graphite/main/diff/373)
--   [http://bazaar.launchpad.net/\~graphite-dev/graphite/main/revision/345.1.52/webapp/graphite/render/glyph.py](/web/20120420193515/http://bazaar.launchpad.net/~graphite-dev/graphite/main/revision/345.1.52/webapp/graphite/render/glyph.py)
+-   [http://bazaar.launchpad.net/\~graphite-dev/graphite/main/diff/373](http://bazaar.launchpad.net/~graphite-dev/graphite/main/diff/373)
+-   [http://bazaar.launchpad.net/\~graphite-dev/graphite/main/revision/345.1.52/webapp/graphite/render/glyph.py](http://bazaar.launchpad.net/~graphite-dev/graphite/main/revision/345.1.52/webapp/graphite/render/glyph.py)
 
 To switch over to use Graphite for graph generation, you just need to
 add the following to `conf.php`:
@@ -501,7 +501,7 @@ RRDtool Slope Mode
 You can now enable slope mode for your RRDtool graphs. This option is
 disabled by default. Slope mode is defined in RRDtool documentation as
 
-> [http://oss.oetiker.ch/rrdtool/doc/rrdgraph.en.html](/web/20120420193515/http://oss.oetiker.ch/rrdtool/doc/rrdgraph.en.html)
+> [http://oss.oetiker.ch/rrdtool/doc/rrdgraph.en.html](http://oss.oetiker.ch/rrdtool/doc/rrdgraph.en.html)
 
 > RRDtool graphs are composed of stair case curves by default. This is
 > in line with the way RRDtool calculates its data. Some people favor a
@@ -512,29 +512,29 @@ Here is an example of two different presentations. First one is standard
 and the second is one with slope mode turned on
 
 [![Standard (no-slope-mode)
-output](/web/20120420193515im_/http://sourceforge.net/apps/trac/ganglia/raw-attachment/wiki/ganglia-web-2/no_slope_mode.png "Standard (no-slope-mode) output")](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/no_slope_mode.png)
-[![](/web/20120420193515im_/http://sourceforge.net/apps/trac/ganglia/raw-attachment/wiki/ganglia-web-2/slope_mode.png)](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/slope_mode.png)
+output](http://sourceforge.net/apps/trac/ganglia/raw-attachment/wiki/ganglia-web-2/no_slope_mode.png "Standard (no-slope-mode) output")](http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/no_slope_mode.png)
+[![](http://sourceforge.net/apps/trac/ganglia/raw-attachment/wiki/ganglia-web-2/slope_mode.png)](http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/slope_mode.png)
 
 ### Attachments
 
--   [network\_report.png](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/network_report.png "View attachment")
+-   [network\_report.png](http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/network_report.png "View attachment")
     (25.6 KB) - added by *alexdean* [13
-    months](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/timeline?from=2011-04-08T02%3A41%3A24Z%2B0000&precision=second "2011-04-08T02:41:24Z+0000 in Timeline")
+    months](http://sourceforge.net/apps/trac/ganglia/timeline?from=2011-04-08T02%3A41%3A24Z%2B0000&precision=second "2011-04-08T02:41:24Z+0000 in Timeline")
     ago. “Example network report, defined via JSON.”
--   [slope\_mode.png](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/slope_mode.png "View attachment")
+-   [slope\_mode.png](http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/slope_mode.png "View attachment")
     (23.4 KB) - added by *vvuksan* [13
-    months](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/timeline?from=2011-04-11T17%3A49%3A28Z%2B0000&precision=second "2011-04-11T17:49:28Z+0000 in Timeline")
+    months](http://sourceforge.net/apps/trac/ganglia/timeline?from=2011-04-11T17%3A49%3A28Z%2B0000&precision=second "2011-04-11T17:49:28Z+0000 in Timeline")
     ago.
--   [no\_slope\_mode.png](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/no_slope_mode.png "View attachment")
+-   [no\_slope\_mode.png](http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/no_slope_mode.png "View attachment")
     (17.4 KB) - added by *vvuksan* [13
-    months](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/timeline?from=2011-04-11T17%3A49%3A53Z%2B0000&precision=second "2011-04-11T17:49:53Z+0000 in Timeline")
+    months](http://sourceforge.net/apps/trac/ganglia/timeline?from=2011-04-11T17%3A49%3A53Z%2B0000&precision=second "2011-04-11T17:49:53Z+0000 in Timeline")
     ago. “Standard (no-slope-mode) output”
--   [authentication\_failed.jpg](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/authentication_failed.jpg "View attachment")
+-   [authentication\_failed.jpg](http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/authentication_failed.jpg "View attachment")
     (46.5 KB) - added by *alexdean* [12
-    months](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/timeline?from=2011-04-21T03%3A43%3A50Z%2B0000&precision=second "2011-04-21T03:43:50Z+0000 in Timeline")
+    months](http://sourceforge.net/apps/trac/ganglia/timeline?from=2011-04-21T03%3A43%3A50Z%2B0000&precision=second "2011-04-21T03:43:50Z+0000 in Timeline")
     ago. “What a user sees if no Apache authentication has been
     configured for login.php.”
--   [aggregate\_stack.png](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/aggregate_stack.png "View attachment")
+-   [aggregate\_stack.png](http://sourceforge.net/apps/trac/ganglia/attachment/wiki/ganglia-web-2/aggregate_stack.png "View attachment")
     (34.9 KB) - added by *vvuksan* [11
-    months](/web/20120420193515/http://sourceforge.net/apps/trac/ganglia/timeline?from=2011-05-14T01%3A37%3A34Z%2B0000&precision=second "2011-05-14T01:37:34Z+0000 in Timeline")
+    months](http://sourceforge.net/apps/trac/ganglia/timeline?from=2011-05-14T01%3A37%3A34Z%2B0000&precision=second "2011-05-14T01:37:34Z+0000 in Timeline")
     ago. “Aggregate Stacked graph”
