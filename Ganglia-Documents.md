@@ -179,7 +179,7 @@ Deploying Ganglia
 -----------------
 
 -   Using Chef
-    [https://github.com/gchef/ganglia-cookbook](https://github.com/gchef/ganglia-cookbook)
+    [https://github.com/ganglia/chef-ganglia](https://github.com/ganglia/chef-ganglia)
 
 ### Attachments
 
