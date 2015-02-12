@@ -12,6 +12,8 @@
 ** support for arrays of metrics (e.g. cpu[0], cpu[1])
 ** support for metric hierarchy/tree structure
 ** possible use of a UUID instead of a metric name for each metric
+* timestamp
+** include the timestamp when the metric was sampled (which may be earlier than the moment it was transmitted on the wire)
 
 == Strategy ==
 
