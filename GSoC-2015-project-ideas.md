@@ -40,8 +40,6 @@ The task:
 * add the aggregated metrics to the cluster view below the individual hosts in the cluster or create a pseudo-host named 'all-$clustername' and store all the aggregated metrics there.
 
 Mentors:
-* [Ben Hartshorne](http://ben.hartshorne.net) ([email](mailto:ganglia@green.hartshorne.net)) - long time ganglia metric contributor
-* Someone familiar with the ganglia core needed
 * Contact us by email and CC the [ganglia-general email list](https://lists.sourceforge.net/lists/listinfo/ganglia-general)
 
 ## API
