@@ -10,6 +10,7 @@ Configure ganglia.conf to receive sFlow data
     }
 
 On the host, configure hsflow.conf to send sFlow data to the ganglia collector
+
       collector {
         ip = 127.0.0.1
       }
