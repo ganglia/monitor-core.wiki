@@ -17,6 +17,8 @@ Ganglia is an open-source project that grew out of the **University of Californi
     * Gmond metric modules (3.1+)
        * [Python](Ganglia-GMond-Python-Modules)
        * [C](Ganglia-GMond-C-Modules)
+    * Alternative data sources
+       * [Host sFlow](Importing-sFlow-Counter-Sampling-Data)
  * Web Frontend
     * [Supported GET variables Web](Web-GET-Vars)
     * [Extending the PHP code](Extend-Web)
