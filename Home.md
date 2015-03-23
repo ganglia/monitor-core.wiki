@@ -1,4 +1,4 @@
-[![Ganglia Logo](logo_small.jpg)](logo_small.jpg)
+![](logo_small.jpg)
 
 # About Ganglia 
 
