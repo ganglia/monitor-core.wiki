@@ -1,4 +1,4 @@
-![](logo_small.jpg)
+![](https://raw.githubusercontent.com/wiki/ganglia/monitor-core/logo_small.jpg)
 
 # About Ganglia 
 
