@@ -21,7 +21,7 @@ In general you will need one receiving gmond per cluster and one gmetad per site
 Easiest way to install it is to use binary packages. On Ubuntu/Debian you can install using apt-get e.g.
 
 <pre>
-apt-get install ganglia-monitor gmetad
+apt-get install ganglia-monitor ganglia-monitor-python gmetad
 </pre>
 
 === Firewall Rules ===
