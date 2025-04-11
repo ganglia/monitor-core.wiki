@@ -5,16 +5,16 @@ To view the current Ganglia installation and configuration
 documentation, use the following links:
 
 [Ganglia 3.1.2 Installation and
-Configuration](http://sourceforge.net/apps/trac/ganglia/wiki/Ganglia%203.1.x%20Installation%20and%20Configuration)
+Configuration](https://web.archive.org/web/20140317172406/http://sourceforge.net/apps/trac/ganglia/wiki/Ganglia%203.1.x%20Installation%20and%20Configuration)
 \
  [Gmond 3.1.2 General
-Configuration](http://sourceforge.net/apps/trac/ganglia/wiki/Gmond%203.1.x%20General%20Configuration)
+Configuration](https://web.archive.org/web/20140203155437/http://sourceforge.net/apps/trac/ganglia/wiki/Gmond%203.1.x%20General%20Configuration)
 
 [Ganglia 3.0.7 Installation and
-Configuration](http://sourceforge.net/apps/trac/ganglia/wiki/Ganglia%203.0.x%20Installation%20and%20Configuration)
+Configuration](https://web.archive.org/web/20140209112108/http://sourceforge.net/apps/trac/ganglia/wiki/Ganglia%203.0.x%20Installation%20and%20Configuration)
 \
  [Gmond 3.0.7 General
-Configuration](http://sourceforge.net/apps/trac/ganglia/wiki/Gmond%203.0.x%20General%20Configuration)
+Configuration](https://web.archive.org/web/20140203155437/http://sourceforge.net/apps/trac/ganglia/wiki/Gmond%203.0.x%20General%20Configuration)
 
 Gmond 
 -----
@@ -32,7 +32,7 @@ Starting with 3.1.0 the configuration has been moved to
 
 Gmond 3.1 configuration directives and differences between a 3.0 and 3.1
 configuration file, are documented on the [Gmond 3.1
-configuration](http://sourceforge.net/apps/trac/ganglia/wiki/Gmond%203.1%20configuration)
+configuration](https://web.archive.org/web/20140203155437/http://sourceforge.net/apps/trac/ganglia/wiki/Gmond%203.1%20configuration)
 page.
 
 Ganglia Installation Guides for specific OSes 
@@ -53,7 +53,7 @@ Integrating Ganglia with other software
 ---------------------------------------
 
 -   [Scaling Ganglia with
-    rrdcached](http://sourceforge.net/apps/trac/ganglia/wiki/rrdcached_integration)
+    rrdcached](https://web.archive.org/web/20140203155437/http://sourceforge.net/apps/trac/ganglia/wiki/rrdcached_integration)
 -   [Monitoring
     Hadoop](http://wiki.apache.org/hadoop/GangliaMetrics)
 -   [Using sFlow-HOST
